@@ -959,5 +959,28 @@
       "Strings"
     ],
     "solution_path": "Easy/add-binary.py"
+  },
+  {
+    "problem_id": "add-digits",
+    "timestamp": "2026-11-30T04:52:51.696825-05:00",
+    "code_sha256": "54a2f0510c22a766c8b35a3c09df3f8b017eaa785f8a41899d54800c44f1366f",
+    "title": "Add Digits",
+    "topic": "Math",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/add-digits/",
+    "correct_code": "class Solution:\n    def addDigits(self, num: int) -> int:\n        if num == 0:\n            return 0\n        return 1 + (num - 1) % 9\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "add-digits",
+      "cases_passed": 5,
+      "code_sha256": "54a2f0510c22a766c8b35a3c09df3f8b017eaa785f8a41899d54800c44f1366f",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-11-30T04:52:51.696825-05:00",
+    "topics": [
+      "Math"
+    ],
+    "solution_path": "Easy/add-digits.py"
   }
 ]
