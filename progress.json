@@ -982,5 +982,28 @@
       "Math"
     ],
     "solution_path": "Easy/add-digits.py"
+  },
+  {
+    "problem_id": "all-paths-from-source-to-target",
+    "timestamp": "2026-12-01T03:57:02.648277-05:00",
+    "code_sha256": "71528331ca93fe97841065818703c8388893f30224cc279e684afb44f3f3763f",
+    "title": "All Paths From Source to Target",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/all-paths-from-source-to-target/",
+    "correct_code": "class Solution:\n    def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:\n        target = len(graph) - 1\n        paths = []\n        stack = [[0]]\n        while stack:\n            path = stack.pop()\n            if path[-1] == target:\n                paths.append(path)\n                continue\n            for neighbor in graph[path[-1]]:\n                stack.append(path + [neighbor])\n        return paths\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "all-paths-from-source-to-target",
+      "cases_passed": 4,
+      "code_sha256": "71528331ca93fe97841065818703c8388893f30224cc279e684afb44f3f3763f",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-01T03:57:02.648277-05:00",
+    "topics": [
+      "Graphs"
+    ],
+    "solution_path": "Medium/all-paths-from-source-to-target.py"
   }
 ]
