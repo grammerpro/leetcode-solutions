@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**49 unique problems archived** · **21 day practice streak** · **49/261 catalog problems completed**
+**50 unique problems archived** · **22 day practice streak** · **50/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 7 |
+| Local tests passed | 8 |
 | LeetCode Accepted | 27 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 26 |
+| Easy | 27 |
 | Medium | 23 |
 | Hard | 0 |
 
@@ -32,6 +32,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Arrays | 3 |
 | Graphs | 3 |
 | Math | 3 |
+| Stacks | 3 |
 | Strings | 3 |
 | Backtracking | 2 |
 | Binary Search | 2 |
@@ -43,12 +44,12 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Linked Lists | 2 |
 | Matrix | 2 |
 | Sliding Window | 2 |
-| Stacks | 2 |
 
 ### Solution index
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stacks | Local tests passed | 2026-12-02 | [Source](Easy/backspace-string-compare.py) |
 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | Local tests passed | 2026-12-01 | [Source](Medium/all-paths-from-source-to-target.py) |
 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math | Local tests passed | 2026-11-30 | [Source](Easy/add-digits.py) |
 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | Strings | Local tests passed | 2026-11-29 | [Source](Easy/add-binary.py) |
@@ -99,5 +100,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-01. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-02. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->

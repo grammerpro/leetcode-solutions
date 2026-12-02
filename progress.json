@@ -1005,5 +1005,28 @@
       "Graphs"
     ],
     "solution_path": "Medium/all-paths-from-source-to-target.py"
+  },
+  {
+    "problem_id": "backspace-string-compare",
+    "timestamp": "2026-12-02T06:50:26.238309-05:00",
+    "code_sha256": "4d925dd85c898db6472716c530b0caffed49212b5b9e744ce7e992f45e701bbc",
+    "title": "Backspace String Compare",
+    "topic": "Stacks",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/backspace-string-compare/",
+    "correct_code": "class Solution:\n    def backspaceCompare(self, s: str, t: str) -> bool:\n        def typed(text):\n            stack = []\n            for char in text:\n                if char != \"#\":\n                    stack.append(char)\n                elif stack:\n                    stack.pop()\n            return stack\n\n        return typed(s) == typed(t)\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "backspace-string-compare",
+      "cases_passed": 4,
+      "code_sha256": "4d925dd85c898db6472716c530b0caffed49212b5b9e744ce7e992f45e701bbc",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-02T06:50:26.238309-05:00",
+    "topics": [
+      "Stacks"
+    ],
+    "solution_path": "Easy/backspace-string-compare.py"
   }
 ]
