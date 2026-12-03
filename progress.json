@@ -1028,5 +1028,28 @@
       "Stacks"
     ],
     "solution_path": "Easy/backspace-string-compare.py"
+  },
+  {
+    "problem_id": "boats-to-save-people",
+    "timestamp": "2026-12-03T10:54:31.236629-05:00",
+    "code_sha256": "98a2c30e2b66b9e74f5db42af0cb6cb4cd3c0d26ebd4c5badb40df791480138b",
+    "title": "Boats to Save People",
+    "topic": "Greedy",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/boats-to-save-people/",
+    "correct_code": "class Solution:\n    def numRescueBoats(self, people: List[int], limit: int) -> int:\n        people.sort()\n        light, heavy = 0, len(people) - 1\n        boats = 0\n        while light <= heavy:\n            if people[light] + people[heavy] <= limit:\n                light += 1\n            heavy -= 1\n            boats += 1\n        return boats\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "boats-to-save-people",
+      "cases_passed": 5,
+      "code_sha256": "98a2c30e2b66b9e74f5db42af0cb6cb4cd3c0d26ebd4c5badb40df791480138b",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-03T10:54:31.236629-05:00",
+    "topics": [
+      "Greedy"
+    ],
+    "solution_path": "Medium/boats-to-save-people.py"
   }
 ]
