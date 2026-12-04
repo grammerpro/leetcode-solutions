@@ -1051,5 +1051,28 @@
       "Greedy"
     ],
     "solution_path": "Medium/boats-to-save-people.py"
+  },
+  {
+    "problem_id": "combinations",
+    "timestamp": "2026-12-04T10:18:34.998816-05:00",
+    "code_sha256": "a881879d1c88a93f1e4400485c0ab31b030aa0777bddbad945130c44c000f6d8",
+    "title": "Combinations",
+    "topic": "Backtracking",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/combinations/",
+    "correct_code": "class Solution:\n    def combine(self, n: int, k: int) -> List[List[int]]:\n        result = []\n        current = []\n\n        def extend(start):\n            if len(current) == k:\n                result.append(current[:])\n                return\n            # Stop early when too few numbers remain to finish the combination.\n            for value in range(start, n - (k - len(current)) + 2):\n                current.append(value)\n                extend(value + 1)\n                current.pop()\n\n        extend(1)\n        return result\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "combinations",
+      "cases_passed": 4,
+      "code_sha256": "a881879d1c88a93f1e4400485c0ab31b030aa0777bddbad945130c44c000f6d8",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-04T10:18:34.998816-05:00",
+    "topics": [
+      "Backtracking"
+    ],
+    "solution_path": "Medium/combinations.py"
   }
 ]
