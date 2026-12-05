@@ -1074,5 +1074,28 @@
       "Backtracking"
     ],
     "solution_path": "Medium/combinations.py"
+  },
+  {
+    "problem_id": "find-all-anagrams-in-a-string",
+    "timestamp": "2026-12-05T04:05:33.715248-05:00",
+    "code_sha256": "d4cd6ec620a28dbaf41461b65acc2496373e51098c8c1e4b8562f50171c69f91",
+    "title": "Find All Anagrams in a String",
+    "topic": "Sliding Window",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+    "correct_code": "class Solution:\n    def findAnagrams(self, s: str, p: str) -> List[int]:\n        size = len(p)\n        if size > len(s):\n            return []\n        need = [0] * 26\n        window = [0] * 26\n        for index in range(size):\n            need[ord(p[index]) - 97] += 1\n            window[ord(s[index]) - 97] += 1\n        starts = [0] if need == window else []\n        for index in range(size, len(s)):\n            window[ord(s[index]) - 97] += 1\n            window[ord(s[index - size]) - 97] -= 1\n            if need == window:\n                starts.append(index - size + 1)\n        return starts\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "find-all-anagrams-in-a-string",
+      "cases_passed": 4,
+      "code_sha256": "d4cd6ec620a28dbaf41461b65acc2496373e51098c8c1e4b8562f50171c69f91",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-05T04:05:33.715248-05:00",
+    "topics": [
+      "Sliding Window"
+    ],
+    "solution_path": "Medium/find-all-anagrams-in-a-string.py"
   }
 ]

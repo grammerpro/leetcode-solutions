@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**52 unique problems archived** · **24 day practice streak** · **52/261 catalog problems completed**
+**53 unique problems archived** · **25 day practice streak** · **53/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 10 |
+| Local tests passed | 11 |
 | LeetCode Accepted | 27 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -22,7 +22,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Difficulty | Problems |
 | :--- | ---: |
 | Easy | 27 |
-| Medium | 25 |
+| Medium | 26 |
 | Hard | 0 |
 
 | Topic | Problems |
@@ -34,6 +34,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Graphs | 3 |
 | Greedy | 3 |
 | Math | 3 |
+| Sliding Window | 3 |
 | Stacks | 3 |
 | Strings | 3 |
 | Binary Search | 2 |
@@ -43,12 +44,12 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Intervals | 2 |
 | Linked Lists | 2 |
 | Matrix | 2 |
-| Sliding Window | 2 |
 
 ### Solution index
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window | Local tests passed | 2026-12-05 | [Source](Medium/find-all-anagrams-in-a-string.py) |
 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Local tests passed | 2026-12-04 | [Source](Medium/combinations.py) |
 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Medium | Greedy | Local tests passed | 2026-12-03 | [Source](Medium/boats-to-save-people.py) |
 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stacks | Local tests passed | 2026-12-02 | [Source](Easy/backspace-string-compare.py) |
@@ -102,5 +103,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-04. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-05. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
