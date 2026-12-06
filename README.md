@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**53 unique problems archived** · **25 day practice streak** · **53/261 catalog problems completed**
+**54 unique problems archived** · **26 day practice streak** · **54/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 11 |
+| Local tests passed | 12 |
 | LeetCode Accepted | 27 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -22,7 +22,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Difficulty | Problems |
 | :--- | ---: |
 | Easy | 27 |
-| Medium | 26 |
+| Medium | 27 |
 | Hard | 0 |
 
 | Topic | Problems |
@@ -31,13 +31,13 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Dynamic Programming | 7 |
 | Arrays | 3 |
 | Backtracking | 3 |
+| Binary Search | 3 |
 | Graphs | 3 |
 | Greedy | 3 |
 | Math | 3 |
 | Sliding Window | 3 |
 | Stacks | 3 |
 | Strings | 3 |
-| Binary Search | 2 |
 | Bit Manipulation | 2 |
 | Hash Tables | 2 |
 | Heaps | 2 |
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Binary Search | Local tests passed | 2026-12-06 | [Source](Medium/find-first-and-last-position-of-element-in-sorted-array.py) |
 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window | Local tests passed | 2026-12-05 | [Source](Medium/find-all-anagrams-in-a-string.py) |
 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Local tests passed | 2026-12-04 | [Source](Medium/combinations.py) |
 | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Medium | Greedy | Local tests passed | 2026-12-03 | [Source](Medium/boats-to-save-people.py) |
@@ -103,5 +104,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-05. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-06. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
