@@ -1120,5 +1120,28 @@
       "Binary Search"
     ],
     "solution_path": "Medium/find-first-and-last-position-of-element-in-sorted-array.py"
+  },
+  {
+    "problem_id": "find-the-difference",
+    "timestamp": "2026-12-07T04:51:21.551409-05:00",
+    "code_sha256": "27e848fc31a5182bcd5810b88bccc06507450205987a638c7bf9a83e32a7d9d5",
+    "title": "Find the Difference",
+    "topic": "Bit Manipulation",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/find-the-difference/",
+    "correct_code": "class Solution:\n    def findTheDifference(self, s: str, t: str) -> str:\n        code = 0\n        for letter in s:\n            code ^= ord(letter)\n        for letter in t:\n            code ^= ord(letter)\n        return chr(code)\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "find-the-difference",
+      "cases_passed": 5,
+      "code_sha256": "27e848fc31a5182bcd5810b88bccc06507450205987a638c7bf9a83e32a7d9d5",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-07T04:51:21.551409-05:00",
+    "topics": [
+      "Bit Manipulation"
+    ],
+    "solution_path": "Easy/find-the-difference.py"
   }
 ]
