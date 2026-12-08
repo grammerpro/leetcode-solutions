@@ -1146,5 +1146,28 @@
       "Bit Manipulation"
     ],
     "solution_path": "Easy/find-the-difference.py"
+  },
+  {
+    "problem_id": "first-unique-character-in-a-string",
+    "timestamp": "2026-12-08T01:25:54.037440-05:00",
+    "code_sha256": "48c0cb3a233a6cf90fcd553762e14abfef1f4d4df57c8ebf780964649c80feb7",
+    "title": "First Unique Character in a String",
+    "topic": "Hash Tables",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+    "correct_code": "from collections import Counter\n\n\nclass Solution:\n    def firstUniqChar(self, s: str) -> int:\n        counts = Counter(s)\n        for index, char in enumerate(s):\n            if counts[char] == 1:\n                return index\n        return -1\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "first-unique-character-in-a-string",
+      "cases_passed": 6,
+      "code_sha256": "48c0cb3a233a6cf90fcd553762e14abfef1f4d4df57c8ebf780964649c80feb7",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-08T01:25:54.037440-05:00",
+    "topics": [
+      "Hash Tables"
+    ],
+    "solution_path": "Easy/first-unique-character-in-a-string.py"
   }
 ]
