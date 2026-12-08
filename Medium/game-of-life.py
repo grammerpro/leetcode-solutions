@@ -1,7 +1,7 @@
 # Problem: Game of Life
 # Topics: Matrix
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/game-of-life/
 
 class Solution:

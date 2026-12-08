@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 13 |
-| LeetCode Accepted | 27 |
+| Local tests passed | 10 |
+| LeetCode Accepted | 30 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -59,9 +59,9 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math | Local tests passed | 2026-11-30 | [Source](Easy/add-digits.py) |
 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | Strings | Local tests passed | 2026-11-29 | [Source](Easy/add-binary.py) |
 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Arrays | Local tests passed | 2026-11-28 | [Source](Medium/3sum.py) |
-| [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | Matrix | Local tests passed | 2026-11-27 | [Source](Medium/game-of-life.py) |
-| [Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | Heaps | Local tests passed | 2026-11-26 | [Source](Medium/furthest-building-you-can-reach.py) |
-| [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked Lists | Local tests passed | 2026-11-25 | [Source](Easy/convert-binary-number-in-a-linked-list-to-integer.py) |
+| [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | Matrix | LeetCode Accepted | 2026-11-27 | [Source](Medium/game-of-life.py) |
+| [Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | Heaps | LeetCode Accepted | 2026-11-26 | [Source](Medium/furthest-building-you-can-reach.py) |
+| [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked Lists | LeetCode Accepted | 2026-11-25 | [Source](Easy/convert-binary-number-in-a-linked-list-to-integer.py) |
 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window | LeetCode Accepted | 2026-11-24 | [Source](Easy/contains-duplicate-ii.py) |
 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Backtracking | LeetCode Accepted | 2026-11-23 | [Source](Medium/combination-sum-ii.py) |
 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | Intervals | LeetCode Accepted | 2026-11-22 | [Source](Medium/car-pooling.py) |

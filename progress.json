@@ -847,13 +847,13 @@
   },
   {
     "problem_id": "convert-binary-number-in-a-linked-list-to-integer",
-    "timestamp": "2026-11-25T04:52:21.609318-05:00",
+    "timestamp": "2026-12-07T21:02:27.125408-05:00",
     "code_sha256": "e82da4675b1bf7c945793ab7ea2c43f30da79a45fa5feed2257c45f8f2adb1cd",
+    "correct_code": "class Solution:\n    def getDecimalValue(self, head: Optional[ListNode]) -> int:\n        value = 0\n        while head:\n            value = value * 2 + head.val\n            head = head.next\n        return value\n",
+    "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
     "title": "Convert Binary Number in a Linked List to Integer",
     "topic": "Linked Lists",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
-    "correct_code": "class Solution:\n    def getDecimalValue(self, head: Optional[ListNode]) -> int:\n        value = 0\n        while head:\n            value = value * 2 + head.val\n            head = head.next\n        return value\n",
     "validation": {
       "status": "passed",
       "problem_id": "convert-binary-number-in-a-linked-list-to-integer",
@@ -861,7 +861,8 @@
       "code_sha256": "e82da4675b1bf7c945793ab7ea2c43f30da79a45fa5feed2257c45f8f2adb1cd",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2211905826",
     "first_completed_at": "2026-11-25T04:52:21.609318-05:00",
     "topics": [
       "Linked Lists"
@@ -870,13 +871,13 @@
   },
   {
     "problem_id": "furthest-building-you-can-reach",
-    "timestamp": "2026-11-26T04:31:53.486829-05:00",
+    "timestamp": "2026-12-07T21:02:33.064886-05:00",
     "code_sha256": "5b23fb2112ff581ec0aa0d6cb886654cb51e1c6d71a44f84734128c690b63c41",
+    "correct_code": "import heapq\n\n\nclass Solution:\n    def furthestBuilding(self, heights: List[int], bricks: int, ladders: int) -> int:\n        # Ladders cover the largest climbs seen so far; bricks pay for the rest.\n        largest_climbs = []\n        for index in range(len(heights) - 1):\n            climb = heights[index + 1] - heights[index]\n            if climb <= 0:\n                continue\n            heapq.heappush(largest_climbs, climb)\n            if len(largest_climbs) > ladders:\n                bricks -= heapq.heappop(largest_climbs)\n                if bricks < 0:\n                    return index\n        return len(heights) - 1\n",
+    "url": "https://leetcode.com/problems/furthest-building-you-can-reach/",
     "title": "Furthest Building You Can Reach",
     "topic": "Heaps",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/furthest-building-you-can-reach/",
-    "correct_code": "import heapq\n\n\nclass Solution:\n    def furthestBuilding(self, heights: List[int], bricks: int, ladders: int) -> int:\n        # Ladders cover the largest climbs seen so far; bricks pay for the rest.\n        largest_climbs = []\n        for index in range(len(heights) - 1):\n            climb = heights[index + 1] - heights[index]\n            if climb <= 0:\n                continue\n            heapq.heappush(largest_climbs, climb)\n            if len(largest_climbs) > ladders:\n                bricks -= heapq.heappop(largest_climbs)\n                if bricks < 0:\n                    return index\n        return len(heights) - 1\n",
     "validation": {
       "status": "passed",
       "problem_id": "furthest-building-you-can-reach",
@@ -884,7 +885,8 @@
       "code_sha256": "5b23fb2112ff581ec0aa0d6cb886654cb51e1c6d71a44f84734128c690b63c41",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2211905970",
     "first_completed_at": "2026-11-26T04:31:53.486829-05:00",
     "topics": [
       "Heaps"
@@ -893,13 +895,13 @@
   },
   {
     "problem_id": "game-of-life",
-    "timestamp": "2026-11-27T04:41:20.087381-05:00",
+    "timestamp": "2026-12-07T21:02:58.696266-05:00",
     "code_sha256": "2b74588e9d9aa5a3aafe6956468ac322c07fa686e08b3cd84e9149a05a5713db",
+    "correct_code": "class Solution:\n    def gameOfLife(self, board: List[List[int]]) -> None:\n        rows, columns = len(board), len(board[0])\n        previous = [row[:] for row in board]\n        for row in range(rows):\n            for column in range(columns):\n                neighbors = 0\n                for near_row in range(max(0, row - 1), min(rows, row + 2)):\n                    for near_column in range(max(0, column - 1), min(columns, column + 2)):\n                        neighbors += previous[near_row][near_column]\n                neighbors -= previous[row][column]\n                if previous[row][column]:\n                    board[row][column] = 1 if neighbors in (2, 3) else 0\n                else:\n                    board[row][column] = 1 if neighbors == 3 else 0\n",
+    "url": "https://leetcode.com/problems/game-of-life/",
     "title": "Game of Life",
     "topic": "Matrix",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/game-of-life/",
-    "correct_code": "class Solution:\n    def gameOfLife(self, board: List[List[int]]) -> None:\n        rows, columns = len(board), len(board[0])\n        previous = [row[:] for row in board]\n        for row in range(rows):\n            for column in range(columns):\n                neighbors = 0\n                for near_row in range(max(0, row - 1), min(rows, row + 2)):\n                    for near_column in range(max(0, column - 1), min(columns, column + 2)):\n                        neighbors += previous[near_row][near_column]\n                neighbors -= previous[row][column]\n                if previous[row][column]:\n                    board[row][column] = 1 if neighbors in (2, 3) else 0\n                else:\n                    board[row][column] = 1 if neighbors == 3 else 0\n",
     "validation": {
       "status": "passed",
       "problem_id": "game-of-life",
@@ -907,7 +909,8 @@
       "code_sha256": "2b74588e9d9aa5a3aafe6956468ac322c07fa686e08b3cd84e9149a05a5713db",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2211906092",
     "first_completed_at": "2026-11-27T04:41:20.087381-05:00",
     "topics": [
       "Matrix"

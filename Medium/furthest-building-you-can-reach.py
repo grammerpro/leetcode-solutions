@@ -1,7 +1,7 @@
 # Problem: Furthest Building You Can Reach
 # Topics: Heaps
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/furthest-building-you-can-reach/
 
 import heapq

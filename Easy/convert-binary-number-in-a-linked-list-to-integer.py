@@ -1,7 +1,7 @@
 # Problem: Convert Binary Number in a Linked List to Integer
 # Topics: Linked Lists
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/
 
 class Solution:
