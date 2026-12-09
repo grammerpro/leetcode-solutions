@@ -1169,5 +1169,28 @@
       "Hash Tables"
     ],
     "solution_path": "Easy/first-unique-character-in-a-string.py"
+  },
+  {
+    "problem_id": "interval-list-intersections",
+    "timestamp": "2026-12-09T07:47:19.877845-05:00",
+    "code_sha256": "2326f12cd2d7b341631fce4a4d4c032e23847aa8037877f70fef835f80c50dd8",
+    "title": "Interval List Intersections",
+    "topic": "Intervals",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/interval-list-intersections/",
+    "correct_code": "class Solution:\n    def intervalIntersection(self, firstList: List[List[int]], secondList: List[List[int]]) -> List[List[int]]:\n        result = []\n        i = j = 0\n        while i < len(firstList) and j < len(secondList):\n            start = max(firstList[i][0], secondList[j][0])\n            end = min(firstList[i][1], secondList[j][1])\n            if start <= end:\n                result.append([start, end])\n            if firstList[i][1] < secondList[j][1]:\n                i += 1\n            else:\n                j += 1\n        return result\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "interval-list-intersections",
+      "cases_passed": 5,
+      "code_sha256": "2326f12cd2d7b341631fce4a4d4c032e23847aa8037877f70fef835f80c50dd8",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-09T07:47:19.877845-05:00",
+    "topics": [
+      "Intervals"
+    ],
+    "solution_path": "Medium/interval-list-intersections.py"
   }
 ]

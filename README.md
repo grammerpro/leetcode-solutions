@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**56 unique problems archived** · **28 day practice streak** · **56/261 catalog problems completed**
+**57 unique problems archived** · **29 day practice streak** · **57/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 11 |
+| Local tests passed | 12 |
 | LeetCode Accepted | 30 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -22,7 +22,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Difficulty | Problems |
 | :--- | ---: |
 | Easy | 29 |
-| Medium | 27 |
+| Medium | 28 |
 | Hard | 0 |
 
 | Topic | Problems |
@@ -36,12 +36,12 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Graphs | 3 |
 | Greedy | 3 |
 | Hash Tables | 3 |
+| Intervals | 3 |
 | Math | 3 |
 | Sliding Window | 3 |
 | Stacks | 3 |
 | Strings | 3 |
 | Heaps | 2 |
-| Intervals | 2 |
 | Linked Lists | 2 |
 | Matrix | 2 |
 
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | Local tests passed | 2026-12-09 | [Source](Medium/interval-list-intersections.py) |
 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Tables | Local tests passed | 2026-12-08 | [Source](Easy/first-unique-character-in-a-string.py) |
 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | Bit Manipulation | Local tests passed | 2026-12-07 | [Source](Easy/find-the-difference.py) |
 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Binary Search | Local tests passed | 2026-12-06 | [Source](Medium/find-first-and-last-position-of-element-in-sorted-array.py) |
@@ -106,5 +107,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-08. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-09. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
