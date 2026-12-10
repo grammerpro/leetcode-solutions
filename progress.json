@@ -919,13 +919,13 @@
   },
   {
     "problem_id": "3sum",
-    "timestamp": "2026-11-28T03:55:38.029287-05:00",
+    "timestamp": "2026-12-09T20:19:50.073523-05:00",
     "code_sha256": "7a8643bfa375bf0dfb8b9c3fd0de066c969fc19c0c9f9e99353adb739bd11b41",
+    "correct_code": "class Solution:\n    def threeSum(self, nums: List[int]) -> List[List[int]]:\n        nums = sorted(nums)\n        triplets = []\n        for first in range(len(nums) - 2):\n            if nums[first] > 0:\n                break\n            if first > 0 and nums[first] == nums[first - 1]:\n                continue\n            left, right = first + 1, len(nums) - 1\n            while left < right:\n                total = nums[first] + nums[left] + nums[right]\n                if total < 0:\n                    left += 1\n                elif total > 0:\n                    right -= 1\n                else:\n                    triplets.append([nums[first], nums[left], nums[right]])\n                    left += 1\n                    right -= 1\n                    while left < right and nums[left] == nums[left - 1]:\n                        left += 1\n        return triplets\n",
+    "url": "https://leetcode.com/problems/3sum/",
     "title": "3Sum",
     "topic": "Arrays",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/3sum/",
-    "correct_code": "class Solution:\n    def threeSum(self, nums: List[int]) -> List[List[int]]:\n        nums = sorted(nums)\n        triplets = []\n        for first in range(len(nums) - 2):\n            if nums[first] > 0:\n                break\n            if first > 0 and nums[first] == nums[first - 1]:\n                continue\n            left, right = first + 1, len(nums) - 1\n            while left < right:\n                total = nums[first] + nums[left] + nums[right]\n                if total < 0:\n                    left += 1\n                elif total > 0:\n                    right -= 1\n                else:\n                    triplets.append([nums[first], nums[left], nums[right]])\n                    left += 1\n                    right -= 1\n                    while left < right and nums[left] == nums[left - 1]:\n                        left += 1\n        return triplets\n",
     "validation": {
       "status": "passed",
       "problem_id": "3sum",
@@ -933,7 +933,8 @@
       "code_sha256": "7a8643bfa375bf0dfb8b9c3fd0de066c969fc19c0c9f9e99353adb739bd11b41",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2213536142",
     "first_completed_at": "2026-11-28T03:55:38.029287-05:00",
     "topics": [
       "Arrays"
@@ -942,13 +943,13 @@
   },
   {
     "problem_id": "add-binary",
-    "timestamp": "2026-11-29T03:48:14.127805-05:00",
+    "timestamp": "2026-12-09T20:20:09.680131-05:00",
     "code_sha256": "b9a9aa6f31c24fc458b6e2fae0b24eaa02f55aa2724fa0a3e7772262bdf58da3",
+    "correct_code": "class Solution:\n    def addBinary(self, a: str, b: str) -> str:\n        digits = []\n        i, j, carry = len(a) - 1, len(b) - 1, 0\n        while i >= 0 or j >= 0 or carry:\n            total = carry\n            if i >= 0:\n                total += ord(a[i]) - ord(\"0\")\n                i -= 1\n            if j >= 0:\n                total += ord(b[j]) - ord(\"0\")\n                j -= 1\n            digits.append(str(total % 2))\n            carry = total // 2\n        return \"\".join(reversed(digits))\n",
+    "url": "https://leetcode.com/problems/add-binary/",
     "title": "Add Binary",
     "topic": "Strings",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/add-binary/",
-    "correct_code": "class Solution:\n    def addBinary(self, a: str, b: str) -> str:\n        digits = []\n        i, j, carry = len(a) - 1, len(b) - 1, 0\n        while i >= 0 or j >= 0 or carry:\n            total = carry\n            if i >= 0:\n                total += ord(a[i]) - ord(\"0\")\n                i -= 1\n            if j >= 0:\n                total += ord(b[j]) - ord(\"0\")\n                j -= 1\n            digits.append(str(total % 2))\n            carry = total // 2\n        return \"\".join(reversed(digits))\n",
     "validation": {
       "status": "passed",
       "problem_id": "add-binary",
@@ -956,7 +957,8 @@
       "code_sha256": "b9a9aa6f31c24fc458b6e2fae0b24eaa02f55aa2724fa0a3e7772262bdf58da3",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2213536270",
     "first_completed_at": "2026-11-29T03:48:14.127805-05:00",
     "topics": [
       "Strings"
@@ -965,13 +967,13 @@
   },
   {
     "problem_id": "add-digits",
-    "timestamp": "2026-11-30T04:52:51.696825-05:00",
+    "timestamp": "2026-12-09T20:20:35.996056-05:00",
     "code_sha256": "54a2f0510c22a766c8b35a3c09df3f8b017eaa785f8a41899d54800c44f1366f",
+    "correct_code": "class Solution:\n    def addDigits(self, num: int) -> int:\n        if num == 0:\n            return 0\n        return 1 + (num - 1) % 9\n",
+    "url": "https://leetcode.com/problems/add-digits/",
     "title": "Add Digits",
     "topic": "Math",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/add-digits/",
-    "correct_code": "class Solution:\n    def addDigits(self, num: int) -> int:\n        if num == 0:\n            return 0\n        return 1 + (num - 1) % 9\n",
     "validation": {
       "status": "passed",
       "problem_id": "add-digits",
@@ -979,7 +981,8 @@
       "code_sha256": "54a2f0510c22a766c8b35a3c09df3f8b017eaa785f8a41899d54800c44f1366f",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2213536400",
     "first_completed_at": "2026-11-30T04:52:51.696825-05:00",
     "topics": [
       "Math"

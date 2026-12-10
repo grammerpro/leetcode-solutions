@@ -1,7 +1,7 @@
 # Problem: Add Digits
 # Topics: Math
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/add-digits/
 
 class Solution:
