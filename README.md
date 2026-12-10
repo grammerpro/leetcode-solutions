@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 9 |
-| LeetCode Accepted | 33 |
+| Local tests passed | 6 |
+| LeetCode Accepted | 36 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -55,9 +55,9 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Binary Search | Local tests passed | 2026-12-06 | [Source](Medium/find-first-and-last-position-of-element-in-sorted-array.py) |
 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window | Local tests passed | 2026-12-05 | [Source](Medium/find-all-anagrams-in-a-string.py) |
 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | Local tests passed | 2026-12-04 | [Source](Medium/combinations.py) |
-| [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Medium | Greedy | Local tests passed | 2026-12-03 | [Source](Medium/boats-to-save-people.py) |
-| [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stacks | Local tests passed | 2026-12-02 | [Source](Easy/backspace-string-compare.py) |
-| [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | Local tests passed | 2026-12-01 | [Source](Medium/all-paths-from-source-to-target.py) |
+| [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | Medium | Greedy | LeetCode Accepted | 2026-12-03 | [Source](Medium/boats-to-save-people.py) |
+| [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stacks | LeetCode Accepted | 2026-12-02 | [Source](Easy/backspace-string-compare.py) |
+| [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | LeetCode Accepted | 2026-12-01 | [Source](Medium/all-paths-from-source-to-target.py) |
 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math | LeetCode Accepted | 2026-11-30 | [Source](Easy/add-digits.py) |
 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | Strings | LeetCode Accepted | 2026-11-29 | [Source](Easy/add-binary.py) |
 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Arrays | LeetCode Accepted | 2026-11-28 | [Source](Medium/3sum.py) |

@@ -1,7 +1,7 @@
 # Problem: All Paths From Source to Target
 # Topics: Graphs
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/all-paths-from-source-to-target/
 
 class Solution:

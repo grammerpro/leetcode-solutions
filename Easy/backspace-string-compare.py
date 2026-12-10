@@ -1,7 +1,7 @@
 # Problem: Backspace String Compare
 # Topics: Stacks
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/backspace-string-compare/
 
 class Solution:

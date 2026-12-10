@@ -991,13 +991,13 @@
   },
   {
     "problem_id": "all-paths-from-source-to-target",
-    "timestamp": "2026-12-01T03:57:02.648277-05:00",
+    "timestamp": "2026-12-09T21:00:14.228561-05:00",
     "code_sha256": "71528331ca93fe97841065818703c8388893f30224cc279e684afb44f3f3763f",
+    "correct_code": "class Solution:\n    def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:\n        target = len(graph) - 1\n        paths = []\n        stack = [[0]]\n        while stack:\n            path = stack.pop()\n            if path[-1] == target:\n                paths.append(path)\n                continue\n            for neighbor in graph[path[-1]]:\n                stack.append(path + [neighbor])\n        return paths\n",
+    "url": "https://leetcode.com/problems/all-paths-from-source-to-target/",
     "title": "All Paths From Source to Target",
     "topic": "Graphs",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/all-paths-from-source-to-target/",
-    "correct_code": "class Solution:\n    def allPathsSourceTarget(self, graph: List[List[int]]) -> List[List[int]]:\n        target = len(graph) - 1\n        paths = []\n        stack = [[0]]\n        while stack:\n            path = stack.pop()\n            if path[-1] == target:\n                paths.append(path)\n                continue\n            for neighbor in graph[path[-1]]:\n                stack.append(path + [neighbor])\n        return paths\n",
     "validation": {
       "status": "passed",
       "problem_id": "all-paths-from-source-to-target",
@@ -1005,7 +1005,8 @@
       "code_sha256": "71528331ca93fe97841065818703c8388893f30224cc279e684afb44f3f3763f",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2213546215",
     "first_completed_at": "2026-12-01T03:57:02.648277-05:00",
     "topics": [
       "Graphs"
@@ -1014,13 +1015,13 @@
   },
   {
     "problem_id": "backspace-string-compare",
-    "timestamp": "2026-12-02T06:50:26.238309-05:00",
+    "timestamp": "2026-12-09T21:00:23.984391-05:00",
     "code_sha256": "4d925dd85c898db6472716c530b0caffed49212b5b9e744ce7e992f45e701bbc",
+    "correct_code": "class Solution:\n    def backspaceCompare(self, s: str, t: str) -> bool:\n        def typed(text):\n            stack = []\n            for char in text:\n                if char != \"#\":\n                    stack.append(char)\n                elif stack:\n                    stack.pop()\n            return stack\n\n        return typed(s) == typed(t)\n",
+    "url": "https://leetcode.com/problems/backspace-string-compare/",
     "title": "Backspace String Compare",
     "topic": "Stacks",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/backspace-string-compare/",
-    "correct_code": "class Solution:\n    def backspaceCompare(self, s: str, t: str) -> bool:\n        def typed(text):\n            stack = []\n            for char in text:\n                if char != \"#\":\n                    stack.append(char)\n                elif stack:\n                    stack.pop()\n            return stack\n\n        return typed(s) == typed(t)\n",
     "validation": {
       "status": "passed",
       "problem_id": "backspace-string-compare",
@@ -1028,7 +1029,8 @@
       "code_sha256": "4d925dd85c898db6472716c530b0caffed49212b5b9e744ce7e992f45e701bbc",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2213546347",
     "first_completed_at": "2026-12-02T06:50:26.238309-05:00",
     "topics": [
       "Stacks"
@@ -1037,13 +1039,13 @@
   },
   {
     "problem_id": "boats-to-save-people",
-    "timestamp": "2026-12-03T10:54:31.236629-05:00",
+    "timestamp": "2026-12-09T21:00:50.647529-05:00",
     "code_sha256": "98a2c30e2b66b9e74f5db42af0cb6cb4cd3c0d26ebd4c5badb40df791480138b",
+    "correct_code": "class Solution:\n    def numRescueBoats(self, people: List[int], limit: int) -> int:\n        people.sort()\n        light, heavy = 0, len(people) - 1\n        boats = 0\n        while light <= heavy:\n            if people[light] + people[heavy] <= limit:\n                light += 1\n            heavy -= 1\n            boats += 1\n        return boats\n",
+    "url": "https://leetcode.com/problems/boats-to-save-people/",
     "title": "Boats to Save People",
     "topic": "Greedy",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/boats-to-save-people/",
-    "correct_code": "class Solution:\n    def numRescueBoats(self, people: List[int], limit: int) -> int:\n        people.sort()\n        light, heavy = 0, len(people) - 1\n        boats = 0\n        while light <= heavy:\n            if people[light] + people[heavy] <= limit:\n                light += 1\n            heavy -= 1\n            boats += 1\n        return boats\n",
     "validation": {
       "status": "passed",
       "problem_id": "boats-to-save-people",
@@ -1051,7 +1053,8 @@
       "code_sha256": "98a2c30e2b66b9e74f5db42af0cb6cb4cd3c0d26ebd4c5badb40df791480138b",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2213546450",
     "first_completed_at": "2026-12-03T10:54:31.236629-05:00",
     "topics": [
       "Greedy"
