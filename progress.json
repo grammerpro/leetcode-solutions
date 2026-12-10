@@ -1198,5 +1198,28 @@
       "Intervals"
     ],
     "solution_path": "Medium/interval-list-intersections.py"
+  },
+  {
+    "problem_id": "ipo",
+    "timestamp": "2026-12-10T03:16:27.120189-05:00",
+    "code_sha256": "fd132e445e41d192b1b9dbb30deb0a7740255c79cf83a5c48e49460125528c72",
+    "title": "IPO",
+    "topic": "Heaps",
+    "difficulty": "Hard",
+    "url": "https://leetcode.com/problems/ipo/",
+    "correct_code": "import heapq\n\n\nclass Solution:\n    def findMaximizedCapital(self, k: int, w: int, profits: List[int], capital: List[int]) -> int:\n        projects = sorted(zip(capital, profits))\n        affordable = []\n        index = 0\n        for _ in range(k):\n            while index < len(projects) and projects[index][0] <= w:\n                heapq.heappush(affordable, -projects[index][1])\n                index += 1\n            if not affordable:\n                break\n            w -= heapq.heappop(affordable)\n        return w\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "ipo",
+      "cases_passed": 5,
+      "code_sha256": "fd132e445e41d192b1b9dbb30deb0a7740255c79cf83a5c48e49460125528c72",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-10T03:16:27.120189-05:00",
+    "topics": [
+      "Heaps"
+    ],
+    "solution_path": "Hard/ipo.py"
   }
 ]
