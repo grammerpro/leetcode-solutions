@@ -1,7 +1,7 @@
 # Problem: Combinations
 # Topics: Backtracking
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/combinations/
 
 class Solution:

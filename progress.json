@@ -1063,13 +1063,13 @@
   },
   {
     "problem_id": "combinations",
-    "timestamp": "2026-12-04T10:18:34.998816-05:00",
+    "timestamp": "2026-12-10T21:00:13.670615-05:00",
     "code_sha256": "a881879d1c88a93f1e4400485c0ab31b030aa0777bddbad945130c44c000f6d8",
+    "correct_code": "class Solution:\n    def combine(self, n: int, k: int) -> List[List[int]]:\n        result = []\n        current = []\n\n        def extend(start):\n            if len(current) == k:\n                result.append(current[:])\n                return\n            # Stop early when too few numbers remain to finish the combination.\n            for value in range(start, n - (k - len(current)) + 2):\n                current.append(value)\n                extend(value + 1)\n                current.pop()\n\n        extend(1)\n        return result\n",
+    "url": "https://leetcode.com/problems/combinations/",
     "title": "Combinations",
     "topic": "Backtracking",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/combinations/",
-    "correct_code": "class Solution:\n    def combine(self, n: int, k: int) -> List[List[int]]:\n        result = []\n        current = []\n\n        def extend(start):\n            if len(current) == k:\n                result.append(current[:])\n                return\n            # Stop early when too few numbers remain to finish the combination.\n            for value in range(start, n - (k - len(current)) + 2):\n                current.append(value)\n                extend(value + 1)\n                current.pop()\n\n        extend(1)\n        return result\n",
     "validation": {
       "status": "passed",
       "problem_id": "combinations",
@@ -1077,7 +1077,8 @@
       "code_sha256": "a881879d1c88a93f1e4400485c0ab31b030aa0777bddbad945130c44c000f6d8",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2214334761",
     "first_completed_at": "2026-12-04T10:18:34.998816-05:00",
     "topics": [
       "Backtracking"
@@ -1086,13 +1087,13 @@
   },
   {
     "problem_id": "find-all-anagrams-in-a-string",
-    "timestamp": "2026-12-05T04:05:33.715248-05:00",
+    "timestamp": "2026-12-10T21:00:31.750675-05:00",
     "code_sha256": "d4cd6ec620a28dbaf41461b65acc2496373e51098c8c1e4b8562f50171c69f91",
+    "correct_code": "class Solution:\n    def findAnagrams(self, s: str, p: str) -> List[int]:\n        size = len(p)\n        if size > len(s):\n            return []\n        need = [0] * 26\n        window = [0] * 26\n        for index in range(size):\n            need[ord(p[index]) - 97] += 1\n            window[ord(s[index]) - 97] += 1\n        starts = [0] if need == window else []\n        for index in range(size, len(s)):\n            window[ord(s[index]) - 97] += 1\n            window[ord(s[index - size]) - 97] -= 1\n            if need == window:\n                starts.append(index - size + 1)\n        return starts\n",
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
     "title": "Find All Anagrams in a String",
     "topic": "Sliding Window",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
-    "correct_code": "class Solution:\n    def findAnagrams(self, s: str, p: str) -> List[int]:\n        size = len(p)\n        if size > len(s):\n            return []\n        need = [0] * 26\n        window = [0] * 26\n        for index in range(size):\n            need[ord(p[index]) - 97] += 1\n            window[ord(s[index]) - 97] += 1\n        starts = [0] if need == window else []\n        for index in range(size, len(s)):\n            window[ord(s[index]) - 97] += 1\n            window[ord(s[index - size]) - 97] -= 1\n            if need == window:\n                starts.append(index - size + 1)\n        return starts\n",
     "validation": {
       "status": "passed",
       "problem_id": "find-all-anagrams-in-a-string",
@@ -1100,7 +1101,8 @@
       "code_sha256": "d4cd6ec620a28dbaf41461b65acc2496373e51098c8c1e4b8562f50171c69f91",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2214334900",
     "first_completed_at": "2026-12-05T04:05:33.715248-05:00",
     "topics": [
       "Sliding Window"
@@ -1109,13 +1111,13 @@
   },
   {
     "problem_id": "find-first-and-last-position-of-element-in-sorted-array",
-    "timestamp": "2026-12-06T03:52:22.392356-05:00",
+    "timestamp": "2026-12-10T21:00:57.462143-05:00",
     "code_sha256": "bbac8d3c6a8ee2624ba3ec28fe6863dc8fb0db268e0c4f8dde2744c53e24dc71",
+    "correct_code": "class Solution:\n    def searchRange(self, nums: List[int], target: int) -> List[int]:\n        def lower_bound(value):\n            low, high = 0, len(nums)\n            while low < high:\n                middle = (low + high) // 2\n                if nums[middle] < value:\n                    low = middle + 1\n                else:\n                    high = middle\n            return low\n\n        first = lower_bound(target)\n        if first == len(nums) or nums[first] != target:\n            return [-1, -1]\n        return [first, lower_bound(target + 1) - 1]\n",
+    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
     "title": "Find First and Last Position of Element in Sorted Array",
     "topic": "Binary Search",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
-    "correct_code": "class Solution:\n    def searchRange(self, nums: List[int], target: int) -> List[int]:\n        def lower_bound(value):\n            low, high = 0, len(nums)\n            while low < high:\n                middle = (low + high) // 2\n                if nums[middle] < value:\n                    low = middle + 1\n                else:\n                    high = middle\n            return low\n\n        first = lower_bound(target)\n        if first == len(nums) or nums[first] != target:\n            return [-1, -1]\n        return [first, lower_bound(target + 1) - 1]\n",
     "validation": {
       "status": "passed",
       "problem_id": "find-first-and-last-position-of-element-in-sorted-array",
@@ -1123,7 +1125,8 @@
       "code_sha256": "bbac8d3c6a8ee2624ba3ec28fe6863dc8fb0db268e0c4f8dde2744c53e24dc71",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2214335020",
     "first_completed_at": "2026-12-06T03:52:22.392356-05:00",
     "topics": [
       "Binary Search"

@@ -1,7 +1,7 @@
 # Problem: Find All Anagrams in a String
 # Topics: Sliding Window
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/find-all-anagrams-in-a-string/
 
 class Solution:

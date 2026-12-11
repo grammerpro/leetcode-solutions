@@ -1,7 +1,7 @@
 # Problem: Find First and Last Position of Element in Sorted Array
 # Topics: Binary Search
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
 
 class Solution:
