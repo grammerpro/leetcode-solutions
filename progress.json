@@ -1224,5 +1224,28 @@
       "Heaps"
     ],
     "solution_path": "Hard/ipo.py"
+  },
+  {
+    "problem_id": "island-perimeter",
+    "timestamp": "2026-12-11T01:38:22.396578-05:00",
+    "code_sha256": "46363e959befac5509367ce13b168c3be4189462024e2c15237a377249cc5c50",
+    "title": "Island Perimeter",
+    "topic": "Matrix",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/island-perimeter/",
+    "correct_code": "class Solution:\n    def islandPerimeter(self, grid: List[List[int]]) -> int:\n        perimeter = 0\n        for row in range(len(grid)):\n            for column in range(len(grid[0])):\n                if grid[row][column]:\n                    perimeter += 4\n                    # Each shared edge removes one side from both cells.\n                    if row and grid[row - 1][column]:\n                        perimeter -= 2\n                    if column and grid[row][column - 1]:\n                        perimeter -= 2\n        return perimeter\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "island-perimeter",
+      "cases_passed": 5,
+      "code_sha256": "46363e959befac5509367ce13b168c3be4189462024e2c15237a377249cc5c50",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-11T01:38:22.396578-05:00",
+    "topics": [
+      "Matrix"
+    ],
+    "solution_path": "Easy/island-perimeter.py"
   }
 ]

@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**58 unique problems archived** · **30 day practice streak** · **58/261 catalog problems completed**
+**59 unique problems archived** · **31 day practice streak** · **59/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 4 |
+| Local tests passed | 5 |
 | LeetCode Accepted | 39 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 29 |
+| Easy | 30 |
 | Medium | 28 |
 | Hard | 1 |
 
@@ -39,16 +39,17 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Heaps | 3 |
 | Intervals | 3 |
 | Math | 3 |
+| Matrix | 3 |
 | Sliding Window | 3 |
 | Stacks | 3 |
 | Strings | 3 |
 | Linked Lists | 2 |
-| Matrix | 2 |
 
 ### Solution index
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Easy | Matrix | Local tests passed | 2026-12-11 | [Source](Easy/island-perimeter.py) |
 | [IPO](https://leetcode.com/problems/ipo/) | Hard | Heaps | Local tests passed | 2026-12-10 | [Source](Hard/ipo.py) |
 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | Local tests passed | 2026-12-09 | [Source](Medium/interval-list-intersections.py) |
 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Tables | Local tests passed | 2026-12-08 | [Source](Easy/first-unique-character-in-a-string.py) |
@@ -108,5 +109,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-10. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-11. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
