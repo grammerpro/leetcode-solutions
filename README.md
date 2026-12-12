@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 5 |
-| LeetCode Accepted | 39 |
+| Local tests passed | 2 |
+| LeetCode Accepted | 42 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -51,9 +51,9 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Easy | Matrix | Local tests passed | 2026-12-11 | [Source](Easy/island-perimeter.py) |
 | [IPO](https://leetcode.com/problems/ipo/) | Hard | Heaps | Local tests passed | 2026-12-10 | [Source](Hard/ipo.py) |
-| [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | Local tests passed | 2026-12-09 | [Source](Medium/interval-list-intersections.py) |
-| [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Tables | Local tests passed | 2026-12-08 | [Source](Easy/first-unique-character-in-a-string.py) |
-| [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | Bit Manipulation | Local tests passed | 2026-12-07 | [Source](Easy/find-the-difference.py) |
+| [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | LeetCode Accepted | 2026-12-09 | [Source](Medium/interval-list-intersections.py) |
+| [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Tables | LeetCode Accepted | 2026-12-08 | [Source](Easy/first-unique-character-in-a-string.py) |
+| [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | Bit Manipulation | LeetCode Accepted | 2026-12-07 | [Source](Easy/find-the-difference.py) |
 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | Binary Search | LeetCode Accepted | 2026-12-06 | [Source](Medium/find-first-and-last-position-of-element-in-sorted-array.py) |
 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | Sliding Window | LeetCode Accepted | 2026-12-05 | [Source](Medium/find-all-anagrams-in-a-string.py) |
 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | Backtracking | LeetCode Accepted | 2026-12-04 | [Source](Medium/combinations.py) |

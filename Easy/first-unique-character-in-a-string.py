@@ -1,7 +1,7 @@
 # Problem: First Unique Character in a String
 # Topics: Hash Tables
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/first-unique-character-in-a-string/
 
 from collections import Counter

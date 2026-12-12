@@ -1135,13 +1135,13 @@
   },
   {
     "problem_id": "find-the-difference",
-    "timestamp": "2026-12-07T04:51:21.551409-05:00",
+    "timestamp": "2026-12-11T21:00:18.595316-05:00",
     "code_sha256": "27e848fc31a5182bcd5810b88bccc06507450205987a638c7bf9a83e32a7d9d5",
+    "correct_code": "class Solution:\n    def findTheDifference(self, s: str, t: str) -> str:\n        code = 0\n        for letter in s:\n            code ^= ord(letter)\n        for letter in t:\n            code ^= ord(letter)\n        return chr(code)\n",
+    "url": "https://leetcode.com/problems/find-the-difference/",
     "title": "Find the Difference",
     "topic": "Bit Manipulation",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/find-the-difference/",
-    "correct_code": "class Solution:\n    def findTheDifference(self, s: str, t: str) -> str:\n        code = 0\n        for letter in s:\n            code ^= ord(letter)\n        for letter in t:\n            code ^= ord(letter)\n        return chr(code)\n",
     "validation": {
       "status": "passed",
       "problem_id": "find-the-difference",
@@ -1149,7 +1149,8 @@
       "code_sha256": "27e848fc31a5182bcd5810b88bccc06507450205987a638c7bf9a83e32a7d9d5",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2215073849",
     "first_completed_at": "2026-12-07T04:51:21.551409-05:00",
     "topics": [
       "Bit Manipulation"
@@ -1158,13 +1159,13 @@
   },
   {
     "problem_id": "first-unique-character-in-a-string",
-    "timestamp": "2026-12-08T01:25:54.037440-05:00",
+    "timestamp": "2026-12-11T21:00:25.917656-05:00",
     "code_sha256": "48c0cb3a233a6cf90fcd553762e14abfef1f4d4df57c8ebf780964649c80feb7",
+    "correct_code": "from collections import Counter\n\n\nclass Solution:\n    def firstUniqChar(self, s: str) -> int:\n        counts = Counter(s)\n        for index, char in enumerate(s):\n            if counts[char] == 1:\n                return index\n        return -1\n",
+    "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
     "title": "First Unique Character in a String",
     "topic": "Hash Tables",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
-    "correct_code": "from collections import Counter\n\n\nclass Solution:\n    def firstUniqChar(self, s: str) -> int:\n        counts = Counter(s)\n        for index, char in enumerate(s):\n            if counts[char] == 1:\n                return index\n        return -1\n",
     "validation": {
       "status": "passed",
       "problem_id": "first-unique-character-in-a-string",
@@ -1172,7 +1173,8 @@
       "code_sha256": "48c0cb3a233a6cf90fcd553762e14abfef1f4d4df57c8ebf780964649c80feb7",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2215073952",
     "first_completed_at": "2026-12-08T01:25:54.037440-05:00",
     "topics": [
       "Hash Tables"
@@ -1181,13 +1183,13 @@
   },
   {
     "problem_id": "interval-list-intersections",
-    "timestamp": "2026-12-09T07:47:19.877845-05:00",
+    "timestamp": "2026-12-11T21:00:52.711409-05:00",
     "code_sha256": "2326f12cd2d7b341631fce4a4d4c032e23847aa8037877f70fef835f80c50dd8",
+    "correct_code": "class Solution:\n    def intervalIntersection(self, firstList: List[List[int]], secondList: List[List[int]]) -> List[List[int]]:\n        result = []\n        i = j = 0\n        while i < len(firstList) and j < len(secondList):\n            start = max(firstList[i][0], secondList[j][0])\n            end = min(firstList[i][1], secondList[j][1])\n            if start <= end:\n                result.append([start, end])\n            if firstList[i][1] < secondList[j][1]:\n                i += 1\n            else:\n                j += 1\n        return result\n",
+    "url": "https://leetcode.com/problems/interval-list-intersections/",
     "title": "Interval List Intersections",
     "topic": "Intervals",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/interval-list-intersections/",
-    "correct_code": "class Solution:\n    def intervalIntersection(self, firstList: List[List[int]], secondList: List[List[int]]) -> List[List[int]]:\n        result = []\n        i = j = 0\n        while i < len(firstList) and j < len(secondList):\n            start = max(firstList[i][0], secondList[j][0])\n            end = min(firstList[i][1], secondList[j][1])\n            if start <= end:\n                result.append([start, end])\n            if firstList[i][1] < secondList[j][1]:\n                i += 1\n            else:\n                j += 1\n        return result\n",
     "validation": {
       "status": "passed",
       "problem_id": "interval-list-intersections",
@@ -1195,7 +1197,8 @@
       "code_sha256": "2326f12cd2d7b341631fce4a4d4c032e23847aa8037877f70fef835f80c50dd8",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2215074021",
     "first_completed_at": "2026-12-09T07:47:19.877845-05:00",
     "topics": [
       "Intervals"

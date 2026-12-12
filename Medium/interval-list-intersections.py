@@ -1,7 +1,7 @@
 # Problem: Interval List Intersections
 # Topics: Intervals
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/interval-list-intersections/
 
 class Solution:

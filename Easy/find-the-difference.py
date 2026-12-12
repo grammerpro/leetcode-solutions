@@ -1,7 +1,7 @@
 # Problem: Find the Difference
 # Topics: Bit Manipulation
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/find-the-difference/
 
 class Solution:
