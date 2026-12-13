@@ -1276,5 +1276,28 @@
       "Linked Lists"
     ],
     "solution_path": "Easy/merge-two-sorted-lists.py"
+  },
+  {
+    "problem_id": "baseball-game",
+    "timestamp": "2026-12-13T00:14:46.818130-05:00",
+    "code_sha256": "28aeb9a29e7d7603cac5d17af59c54985f70ff4134d6d27c3fa4c883ac21a979",
+    "title": "Baseball Game",
+    "topic": "Stacks",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/baseball-game/",
+    "correct_code": "class Solution:\n    def calPoints(self, operations: List[str]) -> int:\n        scores = []\n        for operation in operations:\n            if operation == \"+\":\n                scores.append(scores[-1] + scores[-2])\n            elif operation == \"D\":\n                scores.append(2 * scores[-1])\n            elif operation == \"C\":\n                scores.pop()\n            else:\n                scores.append(int(operation))\n        return sum(scores)\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "baseball-game",
+      "cases_passed": 4,
+      "code_sha256": "28aeb9a29e7d7603cac5d17af59c54985f70ff4134d6d27c3fa4c883ac21a979",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-13T00:14:46.818130-05:00",
+    "topics": [
+      "Stacks"
+    ],
+    "solution_path": "Easy/baseball-game.py"
   }
 ]
