@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 3 |
-| LeetCode Accepted | 42 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 45 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,9 +49,9 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked Lists | Local tests passed | 2026-12-12 | [Source](Easy/merge-two-sorted-lists.py) |
-| [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Easy | Matrix | Local tests passed | 2026-12-11 | [Source](Easy/island-perimeter.py) |
-| [IPO](https://leetcode.com/problems/ipo/) | Hard | Heaps | Local tests passed | 2026-12-10 | [Source](Hard/ipo.py) |
+| [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked Lists | LeetCode Accepted | 2026-12-12 | [Source](Easy/merge-two-sorted-lists.py) |
+| [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Easy | Matrix | LeetCode Accepted | 2026-12-11 | [Source](Easy/island-perimeter.py) |
+| [IPO](https://leetcode.com/problems/ipo/) | Hard | Heaps | LeetCode Accepted | 2026-12-10 | [Source](Hard/ipo.py) |
 | [Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | Intervals | LeetCode Accepted | 2026-12-09 | [Source](Medium/interval-list-intersections.py) |
 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Tables | LeetCode Accepted | 2026-12-08 | [Source](Easy/first-unique-character-in-a-string.py) |
 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | Bit Manipulation | LeetCode Accepted | 2026-12-07 | [Source](Easy/find-the-difference.py) |

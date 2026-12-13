@@ -1,7 +1,7 @@
 # Problem: Island Perimeter
 # Topics: Matrix
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/island-perimeter/
 
 class Solution:

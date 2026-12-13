@@ -1,7 +1,7 @@
 # Problem: IPO
 # Topics: Heaps
 # Difficulty: Hard
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/ipo/
 
 import heapq

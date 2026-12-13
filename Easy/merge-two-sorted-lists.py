@@ -1,7 +1,7 @@
 # Problem: Merge Two Sorted Lists
 # Topics: Linked Lists
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/merge-two-sorted-lists/
 
 class Solution:
