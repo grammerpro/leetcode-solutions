@@ -1300,5 +1300,28 @@
       "Stacks"
     ],
     "solution_path": "Easy/baseball-game.py"
+  },
+  {
+    "problem_id": "can-place-flowers",
+    "timestamp": "2026-12-14T03:35:01.542850-05:00",
+    "code_sha256": "06e3ec43c9b83da56eefa1cbcb346c5c657a6f17048fc02fe244727d19170b62",
+    "title": "Can Place Flowers",
+    "topic": "Greedy",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/can-place-flowers/",
+    "correct_code": "class Solution:\n    def canPlaceFlowers(self, flowerbed: List[int], n: int) -> bool:\n        size = len(flowerbed)\n        for index in range(size):\n            if n <= 0:\n                break\n            if (flowerbed[index] == 0\n                    and (index == 0 or flowerbed[index - 1] == 0)\n                    and (index == size - 1 or flowerbed[index + 1] == 0)):\n                flowerbed[index] = 1\n                n -= 1\n        return n <= 0\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "can-place-flowers",
+      "cases_passed": 7,
+      "code_sha256": "06e3ec43c9b83da56eefa1cbcb346c5c657a6f17048fc02fe244727d19170b62",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-14T03:35:01.542850-05:00",
+    "topics": [
+      "Greedy"
+    ],
+    "solution_path": "Easy/can-place-flowers.py"
   }
 ]
