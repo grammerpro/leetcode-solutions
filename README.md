@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
-| LeetCode Accepted | 45 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 46 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,7 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stacks | Local tests passed | 2026-12-13 | [Source](Easy/baseball-game.py) |
+| [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stacks | LeetCode Accepted | 2026-12-13 | [Source](Easy/baseball-game.py) |
 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked Lists | LeetCode Accepted | 2026-12-12 | [Source](Easy/merge-two-sorted-lists.py) |
 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Easy | Matrix | LeetCode Accepted | 2026-12-11 | [Source](Easy/island-perimeter.py) |
 | [IPO](https://leetcode.com/problems/ipo/) | Hard | Heaps | LeetCode Accepted | 2026-12-10 | [Source](Hard/ipo.py) |
