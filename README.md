@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**62 unique problems archived** · **34 day practice streak** · **62/261 catalog problems completed**
+**63 unique problems archived** · **35 day practice streak** · **63/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
+| Local tests passed | 2 |
 | LeetCode Accepted | 46 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -22,20 +22,20 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Difficulty | Problems |
 | :--- | ---: |
 | Easy | 33 |
-| Medium | 28 |
+| Medium | 29 |
 | Hard | 1 |
 
 | Topic | Problems |
 | :--- | ---: |
 | Trees | 8 |
 | Dynamic Programming | 7 |
+| Graphs | 4 |
 | Greedy | 4 |
 | Stacks | 4 |
 | Arrays | 3 |
 | Backtracking | 3 |
 | Binary Search | 3 |
 | Bit Manipulation | 3 |
-| Graphs | 3 |
 | Hash Tables | 3 |
 | Heaps | 3 |
 | Intervals | 3 |
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Graphs | Local tests passed | 2026-12-15 | [Source](Medium/cheapest-flights-within-k-stops.py) |
 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Greedy | Local tests passed | 2026-12-14 | [Source](Easy/can-place-flowers.py) |
 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stacks | LeetCode Accepted | 2026-12-13 | [Source](Easy/baseball-game.py) |
 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked Lists | LeetCode Accepted | 2026-12-12 | [Source](Easy/merge-two-sorted-lists.py) |
@@ -112,5 +113,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-14. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-15. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->

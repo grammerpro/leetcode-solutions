@@ -1323,5 +1323,28 @@
       "Greedy"
     ],
     "solution_path": "Easy/can-place-flowers.py"
+  },
+  {
+    "problem_id": "cheapest-flights-within-k-stops",
+    "timestamp": "2026-12-15T05:51:30.143704-05:00",
+    "code_sha256": "2a5e7136f26ce26ccb1272a0ce9b727f3edd8674677f17ddef45e52ee9c33d66",
+    "title": "Cheapest Flights Within K Stops",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+    "correct_code": "class Solution:\n    def findCheapestPrice(self, n: int, flights: List[List[int]], src: int, dst: int, k: int) -> int:\n        infinity = float(\"inf\")\n        prices = [infinity] * n\n        prices[src] = 0\n        # Each round allows one more flight; k stops means k + 1 flights.\n        for _ in range(k + 1):\n            updated = prices[:]\n            for origin, destination, price in flights:\n                if prices[origin] + price < updated[destination]:\n                    updated[destination] = prices[origin] + price\n            prices = updated\n        return -1 if prices[dst] == infinity else prices[dst]\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "cheapest-flights-within-k-stops",
+      "cases_passed": 5,
+      "code_sha256": "2a5e7136f26ce26ccb1272a0ce9b727f3edd8674677f17ddef45e52ee9c33d66",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-15T05:51:30.143704-05:00",
+    "topics": [
+      "Graphs"
+    ],
+    "solution_path": "Medium/cheapest-flights-within-k-stops.py"
   }
 ]
