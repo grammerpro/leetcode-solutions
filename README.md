@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 2 |
-| LeetCode Accepted | 46 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 48 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,8 +49,8 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Graphs | Local tests passed | 2026-12-15 | [Source](Medium/cheapest-flights-within-k-stops.py) |
-| [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Greedy | Local tests passed | 2026-12-14 | [Source](Easy/can-place-flowers.py) |
+| [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Graphs | LeetCode Accepted | 2026-12-15 | [Source](Medium/cheapest-flights-within-k-stops.py) |
+| [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Greedy | LeetCode Accepted | 2026-12-14 | [Source](Easy/can-place-flowers.py) |
 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stacks | LeetCode Accepted | 2026-12-13 | [Source](Easy/baseball-game.py) |
 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked Lists | LeetCode Accepted | 2026-12-12 | [Source](Easy/merge-two-sorted-lists.py) |
 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | Easy | Matrix | LeetCode Accepted | 2026-12-11 | [Source](Easy/island-perimeter.py) |

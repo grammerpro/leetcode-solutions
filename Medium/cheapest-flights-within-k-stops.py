@@ -1,7 +1,7 @@
 # Problem: Cheapest Flights Within K Stops
 # Topics: Graphs
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/cheapest-flights-within-k-stops/
 
 class Solution:

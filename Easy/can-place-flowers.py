@@ -1,7 +1,7 @@
 # Problem: Can Place Flowers
 # Topics: Greedy
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/can-place-flowers/
 
 class Solution:
