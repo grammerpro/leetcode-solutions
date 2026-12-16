@@ -1348,5 +1348,28 @@
       "Graphs"
     ],
     "solution_path": "Medium/cheapest-flights-within-k-stops.py"
+  },
+  {
+    "problem_id": "container-with-most-water",
+    "timestamp": "2026-12-16T01:35:54.936987-05:00",
+    "code_sha256": "e92ce50bd2b6079f625263465e973c5aa2de8e646bd80e85de85449a957bfdd3",
+    "title": "Container With Most Water",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "correct_code": "class Solution:\n    def maxArea(self, height: List[int]) -> int:\n        left, right = 0, len(height) - 1\n        best = 0\n        while left < right:\n            best = max(best, (right - left) * min(height[left], height[right]))\n            if height[left] <= height[right]:\n                left += 1\n            else:\n                right -= 1\n        return best\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "container-with-most-water",
+      "cases_passed": 6,
+      "code_sha256": "e92ce50bd2b6079f625263465e973c5aa2de8e646bd80e85de85449a957bfdd3",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-16T01:35:54.936987-05:00",
+    "topics": [
+      "Arrays"
+    ],
+    "solution_path": "Medium/container-with-most-water.py"
   }
 ]
