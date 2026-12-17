@@ -1,7 +1,7 @@
 # Problem: Container With Most Water
 # Topics: Arrays
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/container-with-most-water/
 
 class Solution:

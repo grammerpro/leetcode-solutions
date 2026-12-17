@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
-| LeetCode Accepted | 48 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 49 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,7 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Arrays | Local tests passed | 2026-12-16 | [Source](Medium/container-with-most-water.py) |
+| [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Arrays | LeetCode Accepted | 2026-12-16 | [Source](Medium/container-with-most-water.py) |
 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Graphs | LeetCode Accepted | 2026-12-15 | [Source](Medium/cheapest-flights-within-k-stops.py) |
 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Greedy | LeetCode Accepted | 2026-12-14 | [Source](Easy/can-place-flowers.py) |
 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stacks | LeetCode Accepted | 2026-12-13 | [Source](Easy/baseball-game.py) |
