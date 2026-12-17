@@ -1372,5 +1372,28 @@
       "Arrays"
     ],
     "solution_path": "Medium/container-with-most-water.py"
+  },
+  {
+    "problem_id": "excel-sheet-column-number",
+    "timestamp": "2026-12-17T02:19:01.648108-05:00",
+    "code_sha256": "1eab35a4407f47cae8018dac4b01a9fbafec012fa8f5e611c98062e46cadd95f",
+    "title": "Excel Sheet Column Number",
+    "topic": "Math",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/excel-sheet-column-number/",
+    "correct_code": "class Solution:\n    def titleToNumber(self, columnTitle: str) -> int:\n        number = 0\n        for letter in columnTitle:\n            number = number * 26 + ord(letter) - ord(\"A\") + 1\n        return number\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "excel-sheet-column-number",
+      "cases_passed": 6,
+      "code_sha256": "1eab35a4407f47cae8018dac4b01a9fbafec012fa8f5e611c98062e46cadd95f",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-17T02:19:01.648108-05:00",
+    "topics": [
+      "Math"
+    ],
+    "solution_path": "Easy/excel-sheet-column-number.py"
   }
 ]

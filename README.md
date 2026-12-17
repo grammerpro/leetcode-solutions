@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**64 unique problems archived** · **36 day practice streak** · **64/261 catalog problems completed**
+**65 unique problems archived** · **37 day practice streak** · **65/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 0 |
+| Local tests passed | 1 |
 | LeetCode Accepted | 49 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 33 |
+| Easy | 34 |
 | Medium | 30 |
 | Hard | 1 |
 
@@ -32,6 +32,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Arrays | 4 |
 | Graphs | 4 |
 | Greedy | 4 |
+| Math | 4 |
 | Stacks | 4 |
 | Backtracking | 3 |
 | Binary Search | 3 |
@@ -40,7 +41,6 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Heaps | 3 |
 | Intervals | 3 |
 | Linked Lists | 3 |
-| Math | 3 |
 | Matrix | 3 |
 | Sliding Window | 3 |
 | Strings | 3 |
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math | Local tests passed | 2026-12-17 | [Source](Easy/excel-sheet-column-number.py) |
 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Arrays | LeetCode Accepted | 2026-12-16 | [Source](Medium/container-with-most-water.py) |
 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Graphs | LeetCode Accepted | 2026-12-15 | [Source](Medium/cheapest-flights-within-k-stops.py) |
 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Greedy | LeetCode Accepted | 2026-12-14 | [Source](Easy/can-place-flowers.py) |
@@ -114,5 +115,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-16. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-17. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
