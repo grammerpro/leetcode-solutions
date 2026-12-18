@@ -1395,5 +1395,28 @@
       "Math"
     ],
     "solution_path": "Easy/excel-sheet-column-number.py"
+  },
+  {
+    "problem_id": "find-minimum-in-rotated-sorted-array",
+    "timestamp": "2026-12-18T01:36:45.641274-05:00",
+    "code_sha256": "e39521d49a2734271038e632b7ba27ae4832a2aba50ef6455fad28754b350498",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "topic": "Binary Search",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "correct_code": "class Solution:\n    def findMin(self, nums: List[int]) -> int:\n        left, right = 0, len(nums) - 1\n        while left < right:\n            middle = (left + right) // 2\n            if nums[middle] > nums[right]:\n                left = middle + 1\n            else:\n                right = middle\n        return nums[left]\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "find-minimum-in-rotated-sorted-array",
+      "cases_passed": 7,
+      "code_sha256": "e39521d49a2734271038e632b7ba27ae4832a2aba50ef6455fad28754b350498",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-18T01:36:45.641274-05:00",
+    "topics": [
+      "Binary Search"
+    ],
+    "solution_path": "Medium/find-minimum-in-rotated-sorted-array.py"
   }
 ]
