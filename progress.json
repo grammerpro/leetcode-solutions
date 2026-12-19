@@ -1375,13 +1375,13 @@
   },
   {
     "problem_id": "excel-sheet-column-number",
-    "timestamp": "2026-12-17T02:19:01.648108-05:00",
+    "timestamp": "2026-12-18T21:00:58.869114-05:00",
     "code_sha256": "1eab35a4407f47cae8018dac4b01a9fbafec012fa8f5e611c98062e46cadd95f",
+    "correct_code": "class Solution:\n    def titleToNumber(self, columnTitle: str) -> int:\n        number = 0\n        for letter in columnTitle:\n            number = number * 26 + ord(letter) - ord(\"A\") + 1\n        return number\n",
+    "url": "https://leetcode.com/problems/excel-sheet-column-number/",
     "title": "Excel Sheet Column Number",
     "topic": "Math",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/excel-sheet-column-number/",
-    "correct_code": "class Solution:\n    def titleToNumber(self, columnTitle: str) -> int:\n        number = 0\n        for letter in columnTitle:\n            number = number * 26 + ord(letter) - ord(\"A\") + 1\n        return number\n",
     "validation": {
       "status": "passed",
       "problem_id": "excel-sheet-column-number",
@@ -1389,7 +1389,8 @@
       "code_sha256": "1eab35a4407f47cae8018dac4b01a9fbafec012fa8f5e611c98062e46cadd95f",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2220138993",
     "first_completed_at": "2026-12-17T02:19:01.648108-05:00",
     "topics": [
       "Math"
@@ -1398,13 +1399,13 @@
   },
   {
     "problem_id": "find-minimum-in-rotated-sorted-array",
-    "timestamp": "2026-12-18T01:36:45.641274-05:00",
+    "timestamp": "2026-12-18T21:01:10.810736-05:00",
     "code_sha256": "e39521d49a2734271038e632b7ba27ae4832a2aba50ef6455fad28754b350498",
+    "correct_code": "class Solution:\n    def findMin(self, nums: List[int]) -> int:\n        left, right = 0, len(nums) - 1\n        while left < right:\n            middle = (left + right) // 2\n            if nums[middle] > nums[right]:\n                left = middle + 1\n            else:\n                right = middle\n        return nums[left]\n",
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
     "title": "Find Minimum in Rotated Sorted Array",
     "topic": "Binary Search",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-    "correct_code": "class Solution:\n    def findMin(self, nums: List[int]) -> int:\n        left, right = 0, len(nums) - 1\n        while left < right:\n            middle = (left + right) // 2\n            if nums[middle] > nums[right]:\n                left = middle + 1\n            else:\n                right = middle\n        return nums[left]\n",
     "validation": {
       "status": "passed",
       "problem_id": "find-minimum-in-rotated-sorted-array",
@@ -1412,7 +1413,8 @@
       "code_sha256": "e39521d49a2734271038e632b7ba27ae4832a2aba50ef6455fad28754b350498",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2220139078",
     "first_completed_at": "2026-12-18T01:36:45.641274-05:00",
     "topics": [
       "Binary Search"

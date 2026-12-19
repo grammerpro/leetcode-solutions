@@ -1,7 +1,7 @@
 # Problem: Excel Sheet Column Number
 # Topics: Math
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/excel-sheet-column-number/
 
 class Solution:

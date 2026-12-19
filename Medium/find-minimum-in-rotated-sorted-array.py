@@ -1,7 +1,7 @@
 # Problem: Find Minimum in Rotated Sorted Array
 # Topics: Binary Search
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
 
 class Solution:
