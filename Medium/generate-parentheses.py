@@ -1,7 +1,7 @@
 # Problem: Generate Parentheses
 # Topics: Backtracking
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/generate-parentheses/
 
 class Solution:
