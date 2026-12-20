@@ -1443,5 +1443,28 @@
       "Sliding Window"
     ],
     "solution_path": "Medium/fruit-into-baskets.py"
+  },
+  {
+    "problem_id": "generate-parentheses",
+    "timestamp": "2026-12-20T01:20:49.196002-05:00",
+    "code_sha256": "1830a8c4ec85b37c4044676807d4d00ef7443db8c4226e0d82e8ff07ba3e888f",
+    "title": "Generate Parentheses",
+    "topic": "Backtracking",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/generate-parentheses/",
+    "correct_code": "class Solution:\n    def generateParenthesis(self, n: int) -> List[str]:\n        answer = []\n\n        def build(current, opened, closed):\n            if len(current) == 2 * n:\n                answer.append(\"\".join(current))\n                return\n            if opened < n:\n                current.append(\"(\")\n                build(current, opened + 1, closed)\n                current.pop()\n            if closed < opened:\n                current.append(\")\")\n                build(current, opened, closed + 1)\n                current.pop()\n\n        build([], 0, 0)\n        return answer\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "generate-parentheses",
+      "cases_passed": 4,
+      "code_sha256": "1830a8c4ec85b37c4044676807d4d00ef7443db8c4226e0d82e8ff07ba3e888f",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-20T01:20:49.196002-05:00",
+    "topics": [
+      "Backtracking"
+    ],
+    "solution_path": "Medium/generate-parentheses.py"
   }
 ]
