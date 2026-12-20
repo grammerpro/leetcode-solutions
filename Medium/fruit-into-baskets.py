@@ -1,7 +1,7 @@
 # Problem: Fruit Into Baskets
 # Topics: Sliding Window
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/fruit-into-baskets/
 
 class Solution:

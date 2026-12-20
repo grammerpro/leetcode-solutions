@@ -1423,13 +1423,13 @@
   },
   {
     "problem_id": "fruit-into-baskets",
-    "timestamp": "2026-12-19T01:12:46.124347-05:00",
+    "timestamp": "2026-12-20T07:37:28.731017-05:00",
     "code_sha256": "6a952568138ff821e995b8b2a9e626866dd68fb94e164b9c0c69dc8954ffc8e1",
+    "correct_code": "class Solution:\n    def totalFruit(self, fruits: List[int]) -> int:\n        counts = {}\n        left = most = 0\n        for right, fruit in enumerate(fruits):\n            counts[fruit] = counts.get(fruit, 0) + 1\n            while len(counts) > 2:\n                counts[fruits[left]] -= 1\n                if counts[fruits[left]] == 0:\n                    del counts[fruits[left]]\n                left += 1\n            most = max(most, right - left + 1)\n        return most\n",
+    "url": "https://leetcode.com/problems/fruit-into-baskets/",
     "title": "Fruit Into Baskets",
     "topic": "Sliding Window",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/fruit-into-baskets/",
-    "correct_code": "class Solution:\n    def totalFruit(self, fruits: List[int]) -> int:\n        counts = {}\n        left = most = 0\n        for right, fruit in enumerate(fruits):\n            counts[fruit] = counts.get(fruit, 0) + 1\n            while len(counts) > 2:\n                counts[fruits[left]] -= 1\n                if counts[fruits[left]] == 0:\n                    del counts[fruits[left]]\n                left += 1\n            most = max(most, right - left + 1)\n        return most\n",
     "validation": {
       "status": "passed",
       "problem_id": "fruit-into-baskets",
@@ -1437,7 +1437,8 @@
       "code_sha256": "6a952568138ff821e995b8b2a9e626866dd68fb94e164b9c0c69dc8954ffc8e1",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2221182620",
     "first_completed_at": "2026-12-19T01:12:46.124347-05:00",
     "topics": [
       "Sliding Window"
