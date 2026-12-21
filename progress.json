@@ -1468,5 +1468,28 @@
       "Backtracking"
     ],
     "solution_path": "Medium/generate-parentheses.py"
+  },
+  {
+    "problem_id": "hamming-distance",
+    "timestamp": "2026-12-21T02:16:33.588578-05:00",
+    "code_sha256": "65eb615bae9d2883534fc73fb666cb0aa3695a84f55639077174b98e748f808a",
+    "title": "Hamming Distance",
+    "topic": "Bit Manipulation",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/hamming-distance/",
+    "correct_code": "class Solution:\n    def hammingDistance(self, x: int, y: int) -> int:\n        difference = x ^ y\n        count = 0\n        while difference:\n            difference &= difference - 1\n            count += 1\n        return count\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "hamming-distance",
+      "cases_passed": 6,
+      "code_sha256": "65eb615bae9d2883534fc73fb666cb0aa3695a84f55639077174b98e748f808a",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-21T02:16:33.588578-05:00",
+    "topics": [
+      "Bit Manipulation"
+    ],
+    "solution_path": "Easy/hamming-distance.py"
   }
 ]

@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**68 unique problems archived** · **40 day practice streak** · **68/261 catalog problems completed**
+**69 unique problems archived** · **41 day practice streak** · **69/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 0 |
+| Local tests passed | 1 |
 | LeetCode Accepted | 53 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 34 |
+| Easy | 35 |
 | Medium | 33 |
 | Hard | 1 |
 
@@ -32,12 +32,12 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Arrays | 4 |
 | Backtracking | 4 |
 | Binary Search | 4 |
+| Bit Manipulation | 4 |
 | Graphs | 4 |
 | Greedy | 4 |
 | Math | 4 |
 | Sliding Window | 4 |
 | Stacks | 4 |
-| Bit Manipulation | 3 |
 | Hash Tables | 3 |
 | Heaps | 3 |
 | Intervals | 3 |
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | Local tests passed | 2026-12-21 | [Source](Easy/hamming-distance.py) |
 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking | LeetCode Accepted | 2026-12-20 | [Source](Medium/generate-parentheses.py) |
 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | Sliding Window | LeetCode Accepted | 2026-12-19 | [Source](Medium/fruit-into-baskets.py) |
 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | Binary Search | LeetCode Accepted | 2026-12-18 | [Source](Medium/find-minimum-in-rotated-sorted-array.py) |
@@ -118,5 +119,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-20. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-21. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
