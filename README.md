@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**69 unique problems archived** · **41 day practice streak** · **69/261 catalog problems completed**
+**70 unique problems archived** · **42 day practice streak** · **70/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 0 |
+| Local tests passed | 1 |
 | LeetCode Accepted | 54 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 35 |
+| Easy | 36 |
 | Medium | 33 |
 | Hard | 1 |
 
@@ -35,10 +35,10 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Bit Manipulation | 4 |
 | Graphs | 4 |
 | Greedy | 4 |
+| Hash Tables | 4 |
 | Math | 4 |
 | Sliding Window | 4 |
 | Stacks | 4 |
-| Hash Tables | 3 |
 | Heaps | 3 |
 | Intervals | 3 |
 | Linked Lists | 3 |
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Tables | Local tests passed | 2026-12-22 | [Source](Easy/intersection-of-two-arrays.py) |
 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | LeetCode Accepted | 2026-12-21 | [Source](Easy/hamming-distance.py) |
 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking | LeetCode Accepted | 2026-12-20 | [Source](Medium/generate-parentheses.py) |
 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | Sliding Window | LeetCode Accepted | 2026-12-19 | [Source](Medium/fruit-into-baskets.py) |
@@ -119,5 +120,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-21. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-22. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->
