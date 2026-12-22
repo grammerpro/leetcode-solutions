@@ -1495,13 +1495,13 @@
   },
   {
     "problem_id": "intersection-of-two-arrays",
-    "timestamp": "2026-12-22T02:34:10.226026-05:00",
+    "timestamp": "2026-12-22T09:34:44.391758-05:00",
     "code_sha256": "f59e033f277e18ea60c9fe735ff65df3c10155f904c689fadab81a3e4eeb1f6c",
+    "correct_code": "class Solution:\n    def intersection(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        return list(set(nums1) & set(nums2))\n",
+    "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
     "title": "Intersection of Two Arrays",
     "topic": "Hash Tables",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
-    "correct_code": "class Solution:\n    def intersection(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        return list(set(nums1) & set(nums2))\n",
     "validation": {
       "status": "passed",
       "problem_id": "intersection-of-two-arrays",
@@ -1509,7 +1509,8 @@
       "code_sha256": "f59e033f277e18ea60c9fe735ff65df3c10155f904c689fadab81a3e4eeb1f6c",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2222658610",
     "first_completed_at": "2026-12-22T02:34:10.226026-05:00",
     "topics": [
       "Hash Tables"

@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
-| LeetCode Accepted | 54 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 55 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,7 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Tables | Local tests passed | 2026-12-22 | [Source](Easy/intersection-of-two-arrays.py) |
+| [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Tables | LeetCode Accepted | 2026-12-22 | [Source](Easy/intersection-of-two-arrays.py) |
 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | LeetCode Accepted | 2026-12-21 | [Source](Easy/hamming-distance.py) |
 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking | LeetCode Accepted | 2026-12-20 | [Source](Medium/generate-parentheses.py) |
 | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | Medium | Sliding Window | LeetCode Accepted | 2026-12-19 | [Source](Medium/fruit-into-baskets.py) |

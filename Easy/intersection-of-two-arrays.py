@@ -1,7 +1,7 @@
 # Problem: Intersection of Two Arrays
 # Topics: Hash Tables
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/intersection-of-two-arrays/
 
 class Solution:
