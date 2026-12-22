@@ -1,7 +1,7 @@
 # Problem: Hamming Distance
 # Topics: Bit Manipulation
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/hamming-distance/
 
 class Solution:
