@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**70 unique problems archived** · **42 day practice streak** · **70/261 catalog problems completed**
+**71 unique problems archived** · **43 day practice streak** · **71/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 0 |
+| Local tests passed | 1 |
 | LeetCode Accepted | 55 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 36 |
+| Easy | 37 |
 | Medium | 33 |
 | Hard | 1 |
 
@@ -39,16 +39,17 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Math | 4 |
 | Sliding Window | 4 |
 | Stacks | 4 |
+| Strings | 4 |
 | Heaps | 3 |
 | Intervals | 3 |
 | Linked Lists | 3 |
 | Matrix | 3 |
-| Strings | 3 |
 
 ### Solution index
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Strings | Local tests passed | 2026-12-23 | [Source](Easy/is-subsequence.py) |
 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Tables | LeetCode Accepted | 2026-12-22 | [Source](Easy/intersection-of-two-arrays.py) |
 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | LeetCode Accepted | 2026-12-21 | [Source](Easy/hamming-distance.py) |
 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking | LeetCode Accepted | 2026-12-20 | [Source](Medium/generate-parentheses.py) |
@@ -120,5 +121,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-22. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-23. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->

@@ -1516,5 +1516,28 @@
       "Hash Tables"
     ],
     "solution_path": "Easy/intersection-of-two-arrays.py"
+  },
+  {
+    "problem_id": "is-subsequence",
+    "timestamp": "2026-12-23T02:16:01.895625-05:00",
+    "code_sha256": "bf195c78f5478715aa3c427e58e3d1475a61f313fd41098f703eacea563ee807",
+    "title": "Is Subsequence",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/is-subsequence/",
+    "correct_code": "class Solution:\n    def isSubsequence(self, s: str, t: str) -> bool:\n        index = 0\n        for char in t:\n            if index < len(s) and s[index] == char:\n                index += 1\n        return index == len(s)\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "is-subsequence",
+      "cases_passed": 7,
+      "code_sha256": "bf195c78f5478715aa3c427e58e3d1475a61f313fd41098f703eacea563ee807",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-23T02:16:01.895625-05:00",
+    "topics": [
+      "Strings"
+    ],
+    "solution_path": "Easy/is-subsequence.py"
   }
 ]
