@@ -1,7 +1,7 @@
 # Problem: Is Subsequence
 # Topics: Strings
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/is-subsequence/
 
 class Solution:
