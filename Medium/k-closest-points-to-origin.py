@@ -1,7 +1,7 @@
 # Problem: K Closest Points to Origin
 # Topics: Heaps
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/k-closest-points-to-origin/
 
 import heapq

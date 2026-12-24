@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
-| LeetCode Accepted | 56 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 57 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,7 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heaps | Local tests passed | 2026-12-24 | [Source](Medium/k-closest-points-to-origin.py) |
+| [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heaps | LeetCode Accepted | 2026-12-24 | [Source](Medium/k-closest-points-to-origin.py) |
 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Strings | LeetCode Accepted | 2026-12-23 | [Source](Easy/is-subsequence.py) |
 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Tables | LeetCode Accepted | 2026-12-22 | [Source](Easy/intersection-of-two-arrays.py) |
 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | LeetCode Accepted | 2026-12-21 | [Source](Easy/hamming-distance.py) |

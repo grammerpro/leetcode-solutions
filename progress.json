@@ -1543,13 +1543,13 @@
   },
   {
     "problem_id": "k-closest-points-to-origin",
-    "timestamp": "2026-12-24T02:26:52.714845-05:00",
+    "timestamp": "2026-12-24T15:35:09.486239-05:00",
     "code_sha256": "4e91bb6c5b1086e2c726617de59c66b5f8d6d1380268792a0ff837d930895af2",
+    "correct_code": "import heapq\n\n\nclass Solution:\n    def kClosest(self, points: List[List[int]], k: int) -> List[List[int]]:\n        return heapq.nsmallest(k, points, key=lambda point: point[0] * point[0] + point[1] * point[1])\n",
+    "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
     "title": "K Closest Points to Origin",
     "topic": "Heaps",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
-    "correct_code": "import heapq\n\n\nclass Solution:\n    def kClosest(self, points: List[List[int]], k: int) -> List[List[int]]:\n        return heapq.nsmallest(k, points, key=lambda point: point[0] * point[0] + point[1] * point[1])\n",
     "validation": {
       "status": "passed",
       "problem_id": "k-closest-points-to-origin",
@@ -1557,7 +1557,8 @@
       "code_sha256": "4e91bb6c5b1086e2c726617de59c66b5f8d6d1380268792a0ff837d930895af2",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2224233272",
     "first_completed_at": "2026-12-24T02:26:52.714845-05:00",
     "topics": [
       "Heaps"
