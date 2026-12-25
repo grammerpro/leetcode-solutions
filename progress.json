@@ -1567,13 +1567,13 @@
   },
   {
     "problem_id": "merge-intervals",
-    "timestamp": "2026-12-25T02:40:32.808274-05:00",
+    "timestamp": "2026-12-25T17:24:53.470750-05:00",
     "code_sha256": "471618c4a01fdbf7f0dd5b15ddf2816cb27f0ab34fd20699a6bea91e71b6132b",
+    "correct_code": "class Solution:\n    def merge(self, intervals: List[List[int]]) -> List[List[int]]:\n        merged = []\n        for start, end in sorted(intervals):\n            if merged and start <= merged[-1][1]:\n                merged[-1][1] = max(merged[-1][1], end)\n            else:\n                merged.append([start, end])\n        return merged\n",
+    "url": "https://leetcode.com/problems/merge-intervals/",
     "title": "Merge Intervals",
     "topic": "Intervals",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/merge-intervals/",
-    "correct_code": "class Solution:\n    def merge(self, intervals: List[List[int]]) -> List[List[int]]:\n        merged = []\n        for start, end in sorted(intervals):\n            if merged and start <= merged[-1][1]:\n                merged[-1][1] = max(merged[-1][1], end)\n            else:\n                merged.append([start, end])\n        return merged\n",
     "validation": {
       "status": "passed",
       "problem_id": "merge-intervals",
@@ -1581,7 +1581,8 @@
       "code_sha256": "471618c4a01fdbf7f0dd5b15ddf2816cb27f0ab34fd20699a6bea91e71b6132b",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2224822902",
     "first_completed_at": "2026-12-25T02:40:32.808274-05:00",
     "topics": [
       "Intervals"
