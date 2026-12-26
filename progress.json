@@ -1588,5 +1588,28 @@
       "Intervals"
     ],
     "solution_path": "Medium/merge-intervals.py"
+  },
+  {
+    "problem_id": "middle-of-the-linked-list",
+    "timestamp": "2026-12-26T02:17:02.446683-05:00",
+    "code_sha256": "b4a05ced64fb948a2575da301c6ab3864b6630779e46b8d50595e0d63afb50f1",
+    "title": "Middle of the Linked List",
+    "topic": "Linked Lists",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "correct_code": "class Solution:\n    def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        slow = fast = head\n        while fast and fast.next:\n            slow = slow.next\n            fast = fast.next.next\n        return slow\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "middle-of-the-linked-list",
+      "cases_passed": 4,
+      "code_sha256": "b4a05ced64fb948a2575da301c6ab3864b6630779e46b8d50595e0d63afb50f1",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-26T02:17:02.446683-05:00",
+    "topics": [
+      "Linked Lists"
+    ],
+    "solution_path": "Easy/middle-of-the-linked-list.py"
   }
 ]
