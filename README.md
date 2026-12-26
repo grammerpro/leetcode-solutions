@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
-| LeetCode Accepted | 58 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 59 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,7 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked Lists | Local tests passed | 2026-12-26 | [Source](Easy/middle-of-the-linked-list.py) |
+| [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked Lists | LeetCode Accepted | 2026-12-26 | [Source](Easy/middle-of-the-linked-list.py) |
 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Intervals | LeetCode Accepted | 2026-12-25 | [Source](Medium/merge-intervals.py) |
 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heaps | LeetCode Accepted | 2026-12-24 | [Source](Medium/k-closest-points-to-origin.py) |
 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Strings | LeetCode Accepted | 2026-12-23 | [Source](Easy/is-subsequence.py) |

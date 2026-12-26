@@ -1,7 +1,7 @@
 # Problem: Middle of the Linked List
 # Topics: Linked Lists
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/middle-of-the-linked-list/
 
 class Solution:
