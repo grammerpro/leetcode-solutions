@@ -1612,5 +1612,28 @@
       "Linked Lists"
     ],
     "solution_path": "Easy/middle-of-the-linked-list.py"
+  },
+  {
+    "problem_id": "reshape-the-matrix",
+    "timestamp": "2026-12-27T02:15:58.615834-05:00",
+    "code_sha256": "79f9d558c1a48d1d1f25e90f5fa311dd48a4b72287d7ddd6a950e53173e88888",
+    "title": "Reshape the Matrix",
+    "topic": "Matrix",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/reshape-the-matrix/",
+    "correct_code": "class Solution:\n    def matrixReshape(self, mat: List[List[int]], r: int, c: int) -> List[List[int]]:\n        if len(mat) * len(mat[0]) != r * c:\n            return mat\n        values = [value for row in mat for value in row]\n        return [values[start:start + c] for start in range(0, r * c, c)]\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "reshape-the-matrix",
+      "cases_passed": 5,
+      "code_sha256": "79f9d558c1a48d1d1f25e90f5fa311dd48a4b72287d7ddd6a950e53173e88888",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-27T02:15:58.615834-05:00",
+    "topics": [
+      "Matrix"
+    ],
+    "solution_path": "Easy/reshape-the-matrix.py"
   }
 ]
