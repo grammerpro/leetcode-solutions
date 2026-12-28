@@ -1635,5 +1635,28 @@
       "Matrix"
     ],
     "solution_path": "Easy/reshape-the-matrix.py"
+  },
+  {
+    "problem_id": "basic-calculator-ii",
+    "timestamp": "2026-12-28T03:07:43.600386-05:00",
+    "code_sha256": "6c5842adc2328fe439f9401611c4464d9dc602c6790b433e41775cf61b4486d1",
+    "title": "Basic Calculator II",
+    "topic": "Stacks",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/basic-calculator-ii/",
+    "correct_code": "class Solution:\n    def calculate(self, s: str) -> int:\n        stack = []\n        number = 0\n        operator = \"+\"\n        for index, char in enumerate(s):\n            if char.isdigit():\n                number = number * 10 + int(char)\n            if char in \"+-*/\" or index == len(s) - 1:\n                if operator == \"+\":\n                    stack.append(number)\n                elif operator == \"-\":\n                    stack.append(-number)\n                elif operator == \"*\":\n                    stack.append(stack.pop() * number)\n                else:\n                    top = stack.pop()\n                    quotient = abs(top) // number\n                    stack.append(quotient if top >= 0 else -quotient)\n                if char in \"+-*/\":\n                    operator = char\n                number = 0\n        return sum(stack)\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "basic-calculator-ii",
+      "cases_passed": 8,
+      "code_sha256": "6c5842adc2328fe439f9401611c4464d9dc602c6790b433e41775cf61b4486d1",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-28T03:07:43.600386-05:00",
+    "topics": [
+      "Stacks"
+    ],
+    "solution_path": "Medium/basic-calculator-ii.py"
   }
 ]
