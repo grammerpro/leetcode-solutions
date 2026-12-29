@@ -1,7 +1,7 @@
 # Problem: Reshape the Matrix
 # Topics: Matrix
 # Difficulty: Easy
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/reshape-the-matrix/
 
 class Solution:

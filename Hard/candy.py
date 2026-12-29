@@ -1,7 +1,7 @@
 # Problem: Candy
 # Topics: Greedy
 # Difficulty: Hard
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/candy/
 
 class Solution:

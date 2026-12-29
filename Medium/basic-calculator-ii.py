@@ -1,7 +1,7 @@
 # Problem: Basic Calculator II
 # Topics: Stacks
 # Difficulty: Medium
-# Evidence: Local tests passed
+# Evidence: LeetCode Accepted
 # Link: https://leetcode.com/problems/basic-calculator-ii/
 
 class Solution:

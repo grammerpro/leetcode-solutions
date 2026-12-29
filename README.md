@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 3 |
-| LeetCode Accepted | 59 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 62 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,9 +49,9 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Candy](https://leetcode.com/problems/candy/) | Hard | Greedy | Local tests passed | 2026-12-29 | [Source](Hard/candy.py) |
-| [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stacks | Local tests passed | 2026-12-28 | [Source](Medium/basic-calculator-ii.py) |
-| [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | Matrix | Local tests passed | 2026-12-27 | [Source](Easy/reshape-the-matrix.py) |
+| [Candy](https://leetcode.com/problems/candy/) | Hard | Greedy | LeetCode Accepted | 2026-12-29 | [Source](Hard/candy.py) |
+| [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stacks | LeetCode Accepted | 2026-12-28 | [Source](Medium/basic-calculator-ii.py) |
+| [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | Matrix | LeetCode Accepted | 2026-12-27 | [Source](Easy/reshape-the-matrix.py) |
 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked Lists | LeetCode Accepted | 2026-12-26 | [Source](Easy/middle-of-the-linked-list.py) |
 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Intervals | LeetCode Accepted | 2026-12-25 | [Source](Medium/merge-intervals.py) |
 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | Heaps | LeetCode Accepted | 2026-12-24 | [Source](Medium/k-closest-points-to-origin.py) |
