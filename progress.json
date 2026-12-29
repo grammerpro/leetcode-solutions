@@ -1658,5 +1658,28 @@
       "Stacks"
     ],
     "solution_path": "Medium/basic-calculator-ii.py"
+  },
+  {
+    "problem_id": "candy",
+    "timestamp": "2026-12-29T03:20:32.288801-05:00",
+    "code_sha256": "0d65948f8d0caf556e823d72fa59d97fce00d5e39da5abb531582bdbf1c8eec8",
+    "title": "Candy",
+    "topic": "Greedy",
+    "difficulty": "Hard",
+    "url": "https://leetcode.com/problems/candy/",
+    "correct_code": "class Solution:\n    def candy(self, ratings: List[int]) -> int:\n        size = len(ratings)\n        candies = [1] * size\n        for index in range(1, size):\n            if ratings[index] > ratings[index - 1]:\n                candies[index] = candies[index - 1] + 1\n        for index in range(size - 2, -1, -1):\n            if ratings[index] > ratings[index + 1]:\n                candies[index] = max(candies[index], candies[index + 1] + 1)\n        return sum(candies)\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "candy",
+      "cases_passed": 7,
+      "code_sha256": "0d65948f8d0caf556e823d72fa59d97fce00d5e39da5abb531582bdbf1c8eec8",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-29T03:20:32.288801-05:00",
+    "topics": [
+      "Greedy"
+    ],
+    "solution_path": "Hard/candy.py"
   }
 ]
