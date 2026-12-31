@@ -1687,13 +1687,13 @@
   },
   {
     "problem_id": "course-schedule-ii",
-    "timestamp": "2026-12-30T02:55:02.517400-05:00",
+    "timestamp": "2026-12-30T21:00:13.971680-05:00",
     "code_sha256": "9f6c53a2637e5200ee9876f0abbf83ef9cd543f201c38e72ee7b2f8303a0b0ac",
+    "correct_code": "from collections import deque\n\n\nclass Solution:\n    def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:\n        unlocks = [[] for _ in range(numCourses)]\n        waiting = [0] * numCourses\n        for course, required in prerequisites:\n            unlocks[required].append(course)\n            waiting[course] += 1\n        ready = deque(course for course in range(numCourses) if waiting[course] == 0)\n        order = []\n        while ready:\n            course = ready.popleft()\n            order.append(course)\n            for following in unlocks[course]:\n                waiting[following] -= 1\n                if waiting[following] == 0:\n                    ready.append(following)\n        return order if len(order) == numCourses else []\n",
+    "url": "https://leetcode.com/problems/course-schedule-ii/",
     "title": "Course Schedule II",
     "topic": "Graphs",
     "difficulty": "Medium",
-    "url": "https://leetcode.com/problems/course-schedule-ii/",
-    "correct_code": "from collections import deque\n\n\nclass Solution:\n    def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:\n        unlocks = [[] for _ in range(numCourses)]\n        waiting = [0] * numCourses\n        for course, required in prerequisites:\n            unlocks[required].append(course)\n            waiting[course] += 1\n        ready = deque(course for course in range(numCourses) if waiting[course] == 0)\n        order = []\n        while ready:\n            course = ready.popleft()\n            order.append(course)\n            for following in unlocks[course]:\n                waiting[following] -= 1\n                if waiting[following] == 0:\n                    ready.append(following)\n        return order if len(order) == numCourses else []\n",
     "validation": {
       "status": "passed",
       "problem_id": "course-schedule-ii",
@@ -1701,7 +1701,8 @@
       "code_sha256": "9f6c53a2637e5200ee9876f0abbf83ef9cd543f201c38e72ee7b2f8303a0b0ac",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2228523573",
     "first_completed_at": "2026-12-30T02:55:02.517400-05:00",
     "topics": [
       "Graphs"
