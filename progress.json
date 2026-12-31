@@ -1711,13 +1711,13 @@
   },
   {
     "problem_id": "excel-sheet-column-title",
-    "timestamp": "2026-12-31T02:57:34.437858-05:00",
+    "timestamp": "2026-12-31T10:37:49.214882-05:00",
     "code_sha256": "0eb47687a07d30f2cde57ac53230190aa3af1665b17e675c579530c810dbce10",
+    "correct_code": "class Solution:\n    def convertToTitle(self, columnNumber: int) -> str:\n        letters = []\n        while columnNumber > 0:\n            columnNumber -= 1\n            letters.append(chr(ord(\"A\") + columnNumber % 26))\n            columnNumber //= 26\n        return \"\".join(reversed(letters))\n",
+    "url": "https://leetcode.com/problems/excel-sheet-column-title/",
     "title": "Excel Sheet Column Title",
     "topic": "Math",
     "difficulty": "Easy",
-    "url": "https://leetcode.com/problems/excel-sheet-column-title/",
-    "correct_code": "class Solution:\n    def convertToTitle(self, columnNumber: int) -> str:\n        letters = []\n        while columnNumber > 0:\n            columnNumber -= 1\n            letters.append(chr(ord(\"A\") + columnNumber % 26))\n            columnNumber //= 26\n        return \"\".join(reversed(letters))\n",
     "validation": {
       "status": "passed",
       "problem_id": "excel-sheet-column-title",
@@ -1725,7 +1725,8 @@
       "code_sha256": "0eb47687a07d30f2cde57ac53230190aa3af1665b17e675c579530c810dbce10",
       "validator": "offline-v1"
     },
-    "status": "locally_validated",
+    "status": "accepted",
+    "submission_id": "2228969628",
     "first_completed_at": "2026-12-31T02:57:34.437858-05:00",
     "topics": [
       "Math"

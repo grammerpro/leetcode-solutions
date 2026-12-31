@@ -12,8 +12,8 @@ Python solutions, organized by difficulty, with an honest record of practice and
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 1 |
-| LeetCode Accepted | 63 |
+| Local tests passed | 0 |
+| LeetCode Accepted | 64 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
 
@@ -49,7 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math | Local tests passed | 2026-12-31 | [Source](Easy/excel-sheet-column-title.py) |
+| [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math | LeetCode Accepted | 2026-12-31 | [Source](Easy/excel-sheet-column-title.py) |
 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Graphs | LeetCode Accepted | 2026-12-30 | [Source](Medium/course-schedule-ii.py) |
 | [Candy](https://leetcode.com/problems/candy/) | Hard | Greedy | LeetCode Accepted | 2026-12-29 | [Source](Hard/candy.py) |
 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stacks | LeetCode Accepted | 2026-12-28 | [Source](Medium/basic-calculator-ii.py) |
