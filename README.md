@@ -7,12 +7,12 @@ Python solutions, organized by difficulty, with an honest record of practice and
 
 ![Progress dashboard](leetcode_stats.svg)
 
-**78 unique problems archived** · **50 day practice streak** · **78/261 catalog problems completed**
+**79 unique problems archived** · **51 day practice streak** · **79/261 catalog problems completed**
 
 | Evidence | Problems |
 | :--- | ---: |
 | Legacy (unverified) | 15 |
-| Local tests passed | 0 |
+| Local tests passed | 1 |
 | LeetCode Accepted | 63 |
 
 Local tests do not establish a LeetCode Accepted verdict. Legacy records lack preserved judge evidence. The streak counts the first recorded completion of each unique problem; it is a practice streak, not a LeetCode account streak.
@@ -21,7 +21,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Difficulty | Problems |
 | :--- | ---: |
-| Easy | 39 |
+| Easy | 40 |
 | Medium | 37 |
 | Hard | 2 |
 
@@ -31,6 +31,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Dynamic Programming | 7 |
 | Graphs | 5 |
 | Greedy | 5 |
+| Math | 5 |
 | Stacks | 5 |
 | Arrays | 4 |
 | Backtracking | 4 |
@@ -40,7 +41,6 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | Heaps | 4 |
 | Intervals | 4 |
 | Linked Lists | 4 |
-| Math | 4 |
 | Matrix | 4 |
 | Sliding Window | 4 |
 | Strings | 4 |
@@ -49,6 +49,7 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 
 | Problem | Difficulty | Topics | Evidence | First completed | Python |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math | Local tests passed | 2026-12-31 | [Source](Easy/excel-sheet-column-title.py) |
 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | Graphs | LeetCode Accepted | 2026-12-30 | [Source](Medium/course-schedule-ii.py) |
 | [Candy](https://leetcode.com/problems/candy/) | Hard | Greedy | LeetCode Accepted | 2026-12-29 | [Source](Hard/candy.py) |
 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | Stacks | LeetCode Accepted | 2026-12-28 | [Source](Medium/basic-calculator-ii.py) |
@@ -128,5 +129,5 @@ Local tests do not establish a LeetCode Accepted verdict. Legacy records lack pr
 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | Legacy (unverified) | 2026-05-22 | [Source](Easy/climbing-stairs.py) |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Trees | Legacy (unverified) | 2026-05-22 | [Source](Easy/invert-binary-tree.py) |
 
-Updated 2026-12-30. Progress is regenerated on each run from the durable [completion journal](progress.json).
+Updated 2026-12-31. Progress is regenerated on each run from the durable [completion journal](progress.json).
 <!-- leetcode-progress:end -->

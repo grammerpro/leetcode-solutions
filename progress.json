@@ -1708,5 +1708,28 @@
       "Graphs"
     ],
     "solution_path": "Medium/course-schedule-ii.py"
+  },
+  {
+    "problem_id": "excel-sheet-column-title",
+    "timestamp": "2026-12-31T02:57:34.437858-05:00",
+    "code_sha256": "0eb47687a07d30f2cde57ac53230190aa3af1665b17e675c579530c810dbce10",
+    "title": "Excel Sheet Column Title",
+    "topic": "Math",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/excel-sheet-column-title/",
+    "correct_code": "class Solution:\n    def convertToTitle(self, columnNumber: int) -> str:\n        letters = []\n        while columnNumber > 0:\n            columnNumber -= 1\n            letters.append(chr(ord(\"A\") + columnNumber % 26))\n            columnNumber //= 26\n        return \"\".join(reversed(letters))\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "excel-sheet-column-title",
+      "cases_passed": 6,
+      "code_sha256": "0eb47687a07d30f2cde57ac53230190aa3af1665b17e675c579530c810dbce10",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2026-12-31T02:57:34.437858-05:00",
+    "topics": [
+      "Math"
+    ],
+    "solution_path": "Easy/excel-sheet-column-title.py"
   }
 ]
