@@ -1732,5 +1732,28 @@
       "Math"
     ],
     "solution_path": "Easy/excel-sheet-column-title.py"
+  },
+  {
+    "problem_id": "find-all-numbers-disappeared-in-an-array",
+    "timestamp": "2027-01-01T03:21:00.334126-05:00",
+    "code_sha256": "d8e056dcc165f064b00a10faaf87673137e82606be033db96e10160dd0244939",
+    "title": "Find All Numbers Disappeared in an Array",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+    "correct_code": "class Solution:\n    def findDisappearedNumbers(self, nums: List[int]) -> List[int]:\n        for value in nums:\n            index = abs(value) - 1\n            if nums[index] > 0:\n                nums[index] = -nums[index]\n        return [index + 1 for index, value in enumerate(nums) if value > 0]\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "find-all-numbers-disappeared-in-an-array",
+      "cases_passed": 5,
+      "code_sha256": "d8e056dcc165f064b00a10faaf87673137e82606be033db96e10160dd0244939",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2027-01-01T03:21:00.334126-05:00",
+    "topics": [
+      "Arrays"
+    ],
+    "solution_path": "Easy/find-all-numbers-disappeared-in-an-array.py"
   }
 ]
