@@ -1755,5 +1755,28 @@
       "Arrays"
     ],
     "solution_path": "Easy/find-all-numbers-disappeared-in-an-array.py"
+  },
+  {
+    "problem_id": "find-peak-element",
+    "timestamp": "2027-01-02T02:45:09.439317-05:00",
+    "code_sha256": "ccc9172cb48df2a203f22c20ad0546ecacb1fb4b3a36d78367f314060f65eb8f",
+    "title": "Find Peak Element",
+    "topic": "Binary Search",
+    "difficulty": "Medium",
+    "url": "https://leetcode.com/problems/find-peak-element/",
+    "correct_code": "class Solution:\n    def findPeakElement(self, nums: List[int]) -> int:\n        low, high = 0, len(nums) - 1\n        while low < high:\n            middle = (low + high) // 2\n            if nums[middle] < nums[middle + 1]:\n                low = middle + 1\n            else:\n                high = middle\n        return low\n",
+    "validation": {
+      "status": "passed",
+      "problem_id": "find-peak-element",
+      "cases_passed": 6,
+      "code_sha256": "ccc9172cb48df2a203f22c20ad0546ecacb1fb4b3a36d78367f314060f65eb8f",
+      "validator": "offline-v1"
+    },
+    "status": "locally_validated",
+    "first_completed_at": "2027-01-02T02:45:09.439317-05:00",
+    "topics": [
+      "Binary Search"
+    ],
+    "solution_path": "Medium/find-peak-element.py"
   }
 ]
